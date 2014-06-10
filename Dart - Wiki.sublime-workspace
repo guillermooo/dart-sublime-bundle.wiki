@@ -1,0 +1,3233 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"ut",
+				"utf8_to_text"
+			],
+			[
+				"begin",
+				"beginCaptures	beginCaptures:"
+			],
+			[
+				"utf",
+				"utf-8"
+			],
+			[
+				"Outpu",
+				"OutputPanel"
+			],
+			[
+				"finam",
+				"fileName"
+			],
+			[
+				"pop",
+				"property	prop"
+			],
+			[
+				"ViChange",
+				"ViChangeToLowerCaseByChars"
+			],
+			[
+				"VILI",
+				"VISUAL_LINE"
+			],
+			[
+				"rowco",
+				"row_count"
+			],
+			[
+				"reve",
+				"reverse"
+			],
+			[
+				"reverse",
+				"reverse_search"
+			],
+			[
+				"repe",
+				"repeatable"
+			],
+			[
+				"upxpo",
+				"updates_xpos"
+			],
+			[
+				"nexno",
+				"next_non_white_space_char"
+			],
+			[
+				"line",
+				"line_end"
+			],
+			[
+				"sear",
+				"search_args"
+			],
+			[
+				"RXAN",
+				"RX_ANY_END_TAG"
+			],
+			[
+				"ENDTA",
+				"RX_ANY_END_TAG"
+			],
+			[
+				"statp",
+				"start_pt"
+			],
+			[
+				"ViDel",
+				"ViDeleteByChars"
+			],
+			[
+				"TESTEXCMD",
+				"TESTS_EX_CMDS"
+			],
+			[
+				"_MO",
+				"_MODES_MOTION"
+			],
+			[
+				"tesfun",
+				"TESTS_FUNCTIONAL_ALL_MOTIONS"
+			],
+			[
+				"ViUpper",
+				"ViChangeToUpperCaseByChars"
+			],
+			[
+				"ViChangeToLowerCaseByLi",
+				"ViChangeToLowerCaseByLines"
+			],
+			[
+				"ViChangeToLo",
+				"ViChangeToLowerCaseByLines"
+			],
+			[
+				"prop",
+				"property	prop"
+			],
+			[
+				"inpupa",
+				"input_parser"
+			],
+			[
+				"inppar",
+				"input_parser"
+			],
+			[
+				"seq",
+				"seqs"
+			],
+			[
+				"ViBol",
+				"ViMoveToBol"
+			],
+			[
+				"Name",
+				"ViOpenNameSpace"
+			],
+			[
+				"sub",
+				"substr"
+			],
+			[
+				"cmd_type",
+				"cmd_types"
+			],
+			[
+				"MAppi",
+				"Mapping"
+			],
+			[
+				"Mapp",
+				"Mapping"
+			],
+			[
+				"ton",
+				"tokenize_one"
+			],
+			[
+				"regtr",
+				"regions_transformer"
+			],
+			[
+				"rera",
+				"regions_transformer"
+			],
+			[
+				"kna",
+				"key_name"
+			],
+			[
+				"__",
+				"__	__magic__"
+			],
+			[
+				"VISUAL_BL",
+				"VISUAL_BLOCK"
+			],
+			[
+				"regitr",
+				"regions_transformer"
+			],
+			[
+				"VISUAL_L",
+				"VISUAL_LINE"
+			],
+			[
+				"partia",
+				"partial_sequence"
+			],
+			[
+				"parse",
+				"parse_sequence"
+			],
+			[
+				"Vina",
+				"Vintageous"
+			],
+			[
+				"name",
+				"name"
+			],
+			[
+				"mis",
+				"multi_step"
+			],
+			[
+				"bizbiq",
+				"BIG_Z_BIG_Q"
+			],
+			[
+				"vus",
+				"Vintageous"
+			],
+			[
+				"cty",
+				"CTRL_Y"
+			],
+			[
+				"ctle",
+				"CTRL_E"
+			],
+			[
+				"isd",
+				"is_dirty"
+			],
+			[
+				"old_",
+				"old_sel"
+			],
+			[
+				"canya",
+				"can_yank"
+			],
+			[
+				"vis",
+				"VISUAL_LINE"
+			],
+			[
+				"spl",
+				"sublime_plugin"
+			],
+			[
+				"rgitr",
+				"regions_transformer"
+			],
+			[
+				"GREA",
+				"GREATER_THAN_GREATER_THAN"
+			],
+			[
+				"Eae",
+				"EQUAL_EQUAL"
+			],
+			[
+				"plca",
+				"place_carets"
+			],
+			[
+				"regis",
+				"register"
+			],
+			[
+				"jdir",
+				"jump_direction"
+			],
+			[
+				"jumdi",
+				"jump_directions"
+			],
+			[
+				"Ba",
+				"ViCommandBase"
+			],
+			[
+				"IN",
+				"INTERNAL_NORMAL"
+			],
+			[
+				"NORM",
+				"MODE_NORMAL"
+			],
+			[
+				"suiname",
+				"suite_names"
+			],
+			[
+				"repea",
+				"repeat_count"
+			],
+			[
+				"repeada",
+				"repeat_data"
+			],
+			[
+				"reda",
+				"repeat_data"
+			],
+			[
+				"mus",
+				"must_scroll_into_view"
+			],
+			[
+				"keymp",
+				"key_mappings"
+			],
+			[
+				"sequ",
+				"sequence"
+			],
+			[
+				"MOT",
+				"MOTION"
+			],
+			[
+				"vicmdg",
+				"VI_CMD_VI_GG"
+			],
+			[
+				"keymap",
+				"key_mappings"
+			],
+			[
+				"keym",
+				"key_mappings"
+			],
+			[
+				"par",
+				"partial_sequence"
+			],
+			[
+				"KEYM",
+				"KEY_MAPPING_SCOPE_USER"
+			],
+			[
+				"mesa",
+				"messages"
+			],
+			[
+				"_APGAm",
+				"_PATH_TO_DATA_GAME"
+			],
+			[
+				"REplace",
+				"ReplaceAllString	string ƒ"
+			],
+			[
+				"Utf",
+				"UTF16FromString	[]uint16, error ƒ"
+			],
+			[
+				"New",
+				"NewReader	*bytes.Reader ƒ"
+			],
+			[
+				"GetLo",
+				"GetClipboardText	text string ƒ"
+			],
+			[
+				"UTF",
+				"UTF16ToString	string ƒ"
+			],
+			[
+				"Handle",
+				"HandleFunc	 ƒ"
+			],
+			[
+				"Tab",
+				"TabbedFileWriter"
+			],
+			[
+				"EUsp",
+				"EU_Spanish"
+			],
+			[
+				"SIMP",
+				"GLOSS_ENTRY_SIMPLE"
+			],
+			[
+				"CMda",
+				"CmdData"
+			],
+			[
+				"actvi",
+				"active_view"
+			],
+			[
+				"fo",
+				"FooPackage"
+			],
+			[
+				"mca",
+				"machine_change"
+			],
+			[
+				"def",
+				"defs	Method"
+			],
+			[
+				"path",
+				"path_prefix"
+			],
+			[
+				"get",
+				"get_dirs"
+			],
+			[
+				"or",
+				"MASCULINE_ORDINAL_INDICATOR"
+			],
+			[
+				"doublie",
+				"LEFT_DOUBLE_QUOTATION_MARK"
+			],
+			[
+				"naro",
+				"NARROW_NOBREAK_SPACE"
+			],
+			[
+				"Pret",
+				"PrettifyNums"
+			],
+			[
+				"ex",
+				"Expand"
+			],
+			[
+				"ri",
+				"RIGHT_SMART_SINGLEQUOTE"
+			],
+			[
+				"lef",
+				"LEFT_SMART_SINGLEQUOTE"
+			],
+			[
+				"ars",
+				"argspec"
+			],
+			[
+				"arg",
+				"argspec"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "Home.md",
+			"settings":
+			{
+				"buffer_size": 137,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Dart.sublime-project",
+			"settings":
+			{
+				"buffer_size": 94,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "BuildSystem.md",
+			"settings":
+			{
+				"buffer_size": 214,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "Linter.md",
+			"settings":
+			{
+				"buffer_size": 1159,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "Overview.md",
+			"settings":
+			{
+				"buffer_size": 1143,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "Installation.md",
+			"settings":
+			{
+				"buffer_size": 1526,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/README.md",
+			"settings":
+			{
+				"buffer_size": 3888,
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "",
+	"command_palette":
+	{
+		"height": 289.0,
+		"selected_items":
+		[
+			[
+				"conve",
+				"z:AAAPackageDev: Convert (YAML, JSON, PList) to…"
+			],
+			[
+				"rearr",
+				"z:AAAPackageDev: Convert to YAML and Rearrange Syntax Definition"
+			],
+			[
+				"ssjson",
+				"Set Syntax: JSON"
+			],
+			[
+				"nex",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"cove",
+				"Package Control: Upgrade/Overwrite All Packages"
+			],
+			[
+				"conver",
+				"z:AAAPackageDev: Convert (YAML, JSON, PList) to…"
+			],
+			[
+				"convert",
+				"z:AAAPackageDev: Convert (YAML, JSON, PList) to…"
+			],
+			[
+				"conv",
+				"z:AAAPackageDev: Convert (YAML, JSON, PList) to…"
+			],
+			[
+				"con",
+				"z:AAAPackageDev: Convert to YAML and Rearrange Syntax Definition"
+			],
+			[
+				"converearr",
+				"z:AAAPackageDev: Convert to YAML and Rearrange Syntax Definition"
+			],
+			[
+				"converea",
+				"Convert Case: Swap Case"
+			],
+			[
+				"sspyt",
+				"Set Syntax: Python"
+			],
+			[
+				"ssplainte",
+				"Set Syntax: Plain Text"
+			],
+			[
+				"tospaces",
+				"Indentation: Convert to Spaces"
+			],
+			[
+				"burun",
+				"Build: Dart Run"
+			],
+			[
+				"ssdar",
+				"Set Syntax: Dart"
+			],
+			[
+				"unite",
+				"UnitTesting"
+			],
+			[
+				"packconins",
+				"Package Control: Install Package"
+			],
+			[
+				"uni",
+				"Permute Lines: Unique"
+			],
+			[
+				"preuse",
+				"Preferences: Settings - User"
+			],
+			[
+				"painstal",
+				"Package Control: Install Package"
+			],
+			[
+				"pacremo",
+				"Package Control: Remove Package"
+			],
+			[
+				"prefuser",
+				"Preferences: Settings - User"
+			],
+			[
+				"nee",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"ssdart",
+				"Set Syntax: Dart"
+			],
+			[
+				"darun",
+				"Build: Dart Run"
+			],
+			[
+				"ttospa",
+				"Indentation: Convert to Spaces"
+			],
+			[
+				"ssjo",
+				"Set Syntax: JSON"
+			],
+			[
+				"dart",
+				"Build: Dart Analyzer"
+			],
+			[
+				"dartana",
+				"Build: Dart Analyzer"
+			],
+			[
+				"dabu",
+				"Build: Dart Pub Update"
+			],
+			[
+				"darrun",
+				"Build: Dart Run"
+			],
+			[
+				"dartrun",
+				"Build: Dart Run"
+			],
+			[
+				"ssjs",
+				"Set Syntax: JSON"
+			],
+			[
+				"predefa",
+				"Preferences: Settings - Default"
+			],
+			[
+				"cotota",
+				"Indentation: Convert to Tabs"
+			],
+			[
+				"cototab",
+				"Indentation: Convert to Tabs"
+			],
+			[
+				"ssda",
+				"Set Syntax: Dart"
+			],
+			[
+				"aaconver",
+				"z:AAAPackageDev: Convert (YAML, JSON, PList) to…"
+			],
+			[
+				"aaaconver",
+				"z:AAAPackageDev: Convert (YAML, JSON, PList) to…"
+			],
+			[
+				"ssdef",
+				"Set Syntax: Sublime Text Syntax Def (JSON)"
+			],
+			[
+				"json",
+				"Set Syntax: Sublime Text Syntax Def (JSON)"
+			],
+			[
+				"ssjsontm",
+				"Set Syntax: Json Generic Object Elements"
+			],
+			[
+				"packageins",
+				"Package Control: Install Package"
+			],
+			[
+				"cototabs",
+				"Indentation: Convert to Tabs"
+			],
+			[
+				"ssc",
+				"Set Syntax: C"
+			],
+			[
+				"reset",
+				"Vintageous: Reset"
+			],
+			[
+				"bute",
+				"Build: Test"
+			],
+			[
+				"ssp",
+				"Set Syntax: Python"
+			],
+			[
+				"runte",
+				"FSharp: Run Tests"
+			],
+			[
+				"vintogl",
+				"Vintageous: Toggle"
+			],
+			[
+				"vinto",
+				"Vintageous: Toggle"
+			],
+			[
+				"brwo",
+				"Preferences: Browse Packages"
+			],
+			[
+				"ne",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"keydef",
+				"Preferences: Key Bindings - Default"
+			],
+			[
+				"prese",
+				"Preferences: Settings - User"
+			],
+			[
+				"browsepa",
+				"Preferences: Browse Packages"
+			],
+			[
+				"brow",
+				"Preferences: Browse Packages"
+			],
+			[
+				"nerro",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"ner",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"nerror",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"nerr",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"nero",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"neer",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"lineer",
+				"SublimeLinter: Next Error"
+			],
+			[
+				"paconin",
+				"Package Control: Install Package"
+			],
+			[
+				"packremove",
+				"Package Control: Remove Package"
+			],
+			[
+				"pain",
+				"Package Control: Install Package"
+			],
+			[
+				"pacon",
+				"Package Control: Install Package"
+			],
+			[
+				"pacontrins",
+				"Package Control: Install Package"
+			],
+			[
+				"pacoin",
+				"Package Control: Install Package"
+			],
+			[
+				"but",
+				"Build: Test"
+			],
+			[
+				"pruse",
+				"Preferences: Settings - User"
+			],
+			[
+				"GoSublime: shoe",
+				"GoSublime: Show errors"
+			],
+			[
+				"GoSublime: showero",
+				"GoSublime: Show errors"
+			],
+			[
+				"GoSublime: ",
+				"GoSublime: Activate 9o"
+			],
+			[
+				"GoSublime: addpack",
+				"GoSublime: Add/Remove package"
+			],
+			[
+				"ute",
+				"Build: Test"
+			],
+			[
+				"preke",
+				"Preferences: Key Bindings - Default"
+			],
+			[
+				"sshm",
+				"Set Syntax: HTML"
+			],
+			[
+				"sshtml",
+				"Set Syntax: HTML"
+			],
+			[
+				"vite",
+				"Vintageous Surround: Run Tests..."
+			],
+			[
+				"...",
+				"Vintageous Surround: Run Tests..."
+			],
+			[
+				"buite",
+				"Build: Test"
+			],
+			[
+				"vimke",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			],
+			[
+				"reuse",
+				"Preferences: Settings - User"
+			],
+			[
+				"keyde",
+				"Preferences: Key Bindings - Default"
+			],
+			[
+				"builte",
+				"Build: Test"
+			],
+			[
+				"bte",
+				"Build: Test"
+			],
+			[
+				"btest",
+				"Build: Test"
+			],
+			[
+				"buie",
+				"Build: Test"
+			],
+			[
+				"buildte",
+				"Build: Test"
+			],
+			[
+				"buildrun",
+				"Build: Run"
+			],
+			[
+				"buviru",
+				"Build: Vintageous: Run Tests"
+			],
+			[
+				"..",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"prefuse",
+				"Preferences: Settings - User"
+			],
+			[
+				"vinrese",
+				"Vintageous: Reset"
+			],
+			[
+				"prede",
+				"Preferences: Settings - Default"
+			],
+			[
+				"predef",
+				"Preferences: Settings - Default"
+			],
+			[
+				"presuse",
+				"Preferences: Settings - User"
+			],
+			[
+				"preue",
+				"Preferences: Settings - User"
+			],
+			[
+				"vike",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			],
+			[
+				"run.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"vimkey",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			],
+			[
+				"vikeys",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			],
+			[
+				"vimkeys",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			],
+			[
+				"vintageoustogg",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			],
+			[
+				"totab",
+				"View: Toggle Tabs"
+			],
+			[
+				"vin.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"vi.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"vi.t",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"ssh",
+				"Set Syntax: HTML"
+			],
+			[
+				"i.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"tospace",
+				"Indentation: Convert to Spaces"
+			],
+			[
+				"virese",
+				"Vintageous: Reset"
+			],
+			[
+				"vi",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"te.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"vis.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"in.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"vite.",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"vitest",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"totabs",
+				"View: Toggle Tabs"
+			],
+			[
+				"exiform",
+				"Vintageous: Exit from command mode"
+			],
+			[
+				"pre",
+				"Preferences: Settings - User"
+			],
+			[
+				"force",
+				"Vintageous: Exit from command mode"
+			],
+			[
+				".",
+				"Vintageous: Run Tests..."
+			],
+			[
+				"cotospa",
+				"Indentation: Convert to Spaces"
+			],
+			[
+				"vimcl",
+				"Vintageous: Toggle Vim Ctrl Keys"
+			]
+		],
+		"width": 520.0
+	},
+	"console":
+	{
+		"height": 507.0,
+		"history":
+		[
+			"\"foo\" is str",
+			"view.settings().get('dartlint_active')",
+			"view.settings.get('dartlint_active')",
+			"view.settings().get('dartlint_on_load')",
+			"view.settings().get('dartlint_on_save')",
+			"view.settings().get('dartlint_on_load')",
+			"window.settings().get('dartling_on_load')",
+			"view.settings().get('dartling_on_load')",
+			"view.settings().get('dartling_on_save')",
+			"view.settings().get('dartling_on_save0)",
+			"l.level",
+			"l=logging.getLogger()",
+			"import logging",
+			"l.setLevel(None)",
+			"l",
+			"l=logging.getLogger(None)",
+			"import logging",
+			"sys.version",
+			"import sys",
+			"view.match_selector(s(0).a, 'comment')",
+			"view.match_selector(s(0).a)",
+			"view.match_selector(s[0].a)",
+			"view.match_selector",
+			"sublime.log_commands(True)",
+			"s(0).b",
+			"view.size()",
+			"view.run_command('wrap_lines')",
+			"15//2",
+			"15/2",
+			"view.viewport_position()",
+			"view.viewport_extent()",
+			"[s for s in dir(view) if 'port' in s]",
+			"view.settings().set('translate_tabs_to_spaces', True)",
+			"view.settings().get('translate_tabs_to_spaces')",
+			"jlkjjl",
+			"view.run_command('indent')",
+			"view.run_command('reindent', {'force_indent': False})",
+			"view.run_command('reindent')",
+			"dir(sublime_plugin)",
+			"import sublime_plugin",
+			"dir(sublime_plugin)",
+			"view.layout_extent()",
+			"view.viewport_position()",
+			"sublime.log_commands(True)",
+			"view.text_to_layout(view.sel()[0].b)",
+			"view.sel().add(sublime.Region(116))",
+			"view.layout_to_text((100, 100))",
+			"view.layout_to_text((0, 10))",
+			"view.layout_to_text(0, 10)",
+			"sublime.log_commands(True)",
+			"r.cover",
+			"r.contains",
+			"r=sublime.Region(1, 10)",
+			"view.settings().get('tab_size')",
+			"print(Counter.__doc__)",
+			"Counter('\\t\\tfoobar')",
+			"from collections import Counter",
+			"at_punctuation(view, view.sel()[0].b)",
+			"from Vintageous.vi.units import at_punctuation",
+			"max(1, 2)",
+			"view.score_selector(0, 'text.html')",
+			"view.score_selector('text.html', 0)",
+			"view.run_command('show_scope_name')",
+			"view.syntax_file_name",
+			"view.syntax_name",
+			"view.score_selector('html.source', 0)",
+			"view.score_selector(0, 'html.source')",
+			"view.score_selector(0, 'source.html')",
+			"view.score_selector(0, 'text.html')",
+			"view.score_selector(0, 'text.source')",
+			"view.score_selector(0, 'source.text')",
+			"dir(view)",
+			"view.scope_scòre(0, 'source.text')",
+			"view.match_selector(0, 'source.text')",
+			"view.match_selector",
+			"view.selector_scope",
+			"foo",
+			"foo = 1 if True else False",
+			"view.find(\"asfdasdfafd\", 100, sublime.IGNORECASE)",
+			"view.find(\"asfdasdfafd\", 0, sublime.IGNORECASE)",
+			"view.find(\"\", 0)",
+			"view.find(\"ASFASDFA\", 0) is None",
+			"view.find(\"ASFASDFA\", 0)",
+			"x == False",
+			"x = view.find(\"XXFOO\", 0)",
+			"view.find(\"XXFOO\", 0)",
+			"view.find(\"XXFOO\")",
+			"{\"foo\":\"bar\"} + {\"fizz\": \"buzz\"}",
+			"view.find(\"foo\", 100, 0)",
+			"def foo(hey:strt, ho:int):",
+			"def foo(hey:str, ho:int): pass",
+			"sys.version",
+			"import sys",
+			"[\"one\", \"two\", \"three\", \"one\"].index(\"one\")",
+			"dir([])",
+			"[].lastindex",
+			"[].rindex",
+			"[].lindex",
+			"re.match.__doc__",
+			"re.match",
+			"re.search(\"o\", \"foo\")",
+			"re.search(\"foo\", \"o\")",
+			"re.search",
+			"re.find",
+			"import re",
+			"x()",
+			"x = lambda: True",
+			"lambda: True",
+			"[x for x in dir(view) if 'syntax' in x]",
+			"view.settings().get('syntax')",
+			"view.settings.get('syntax')",
+			"view.settings['syntax']",
+			"[x for x in dir(view) if 'syntax' in x]",
+			"[x for x in dir(view) if x.startswith('syntax')]",
+			"view.syntax_file",
+			"view.syntax",
+			"os.name",
+			"import os",
+			"m()",
+			"m = mock.Mock(return_value='foo')",
+			"from unittest import mock",
+			"sublime.log_result_regex(True)",
+			"sublime.log_result_regex",
+			"from contextlib import contextmanager",
+			"os.chdir",
+			"os.getcwd()",
+			"os.getcwd",
+			"dir(os)"
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle.wiki",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle"
+	],
+	"file_history":
+	[
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Dart.sublime-build",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Dart.sublime-project",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Dart.sublime-settings",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/dartlint.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle.wiki/GettingStarted.md",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/LICENSE",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Snippets/main.tmSnippet",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/AUTHORS",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle.wiki/BuildSystem.md",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle.wiki/Installation.md",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Snippets/class.tmSnippet",
+		"/C/Users/guillermo/Utilities/Sublime Text 3/encoding.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/lib/plat.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/lib/path.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/lib/panels.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/CHANGELOG.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/.no-sublime-package",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Dart.tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Dart.YAML-tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Dart.JSON-tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Snippets/library.tmSnippet",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Symbol List.YAML-tmPreferences",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Main.sublime-menu",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/hello.dart",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Snippets/method.tmSnippet",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/tests/test_dartlint.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/pub_support.py",
+		"/C/Users/guillermo/Utilities/Sublime Text 3/Data/Packages/User/Dart.sublime-settings",
+		"/C/Users/guillermo/Utilities/Sublime Text 3/Data/Packages/User/Preferences.sublime-settings",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/__init__.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Comments.tmPreferences",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Snippets/import.tmSnippet",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/foo.dart",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Support/Comments.sublime-completions",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Comments.tmPreferences",
+		"/C/Users/guillermo/Utilities/Sublime Text 3/Data/Packages/Default/Preferences.sublime-settings",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Dart.YAML-tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Symbol List.tmPreferences",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Dart.tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/method.tmSnippet",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Main.sublime-menu",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/class.tmSnippet",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Dart.JSON-tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/LICENSE.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_move_by_word_ends.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_big_word.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test_vi_big_p.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/Default.sublime-mousemap",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_tag_text_object.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/__init__.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.5.1.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.5.11.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.5.9.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_h.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/Vintageous.sublime-build",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/install.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/VintageousEx Cmdline.sublime-settings",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/Default.sublime-keymap",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/Vintageous.sublime-project",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/ex/ex_location.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/text_objects.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/test_entering_normal_mode.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/.travis.yml",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_text_objects.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_j.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_k.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/modelines.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/manifest.json",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_big_i.py",
+		"/C/Users/guillermo/utilities/sublime text 3/Data/Packages/User/Default.sublime-commands",
+		"/C/Users/guillermo/utilities/sublime text 3/Data/Packages/User/toggle_vintageous.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/Vintageous.sublime-commands",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/CHANGES.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.5.10.txt",
+		"/C/Users/guillermo/utilities/sublime text 3/Data/Packages/Default/Default (Windows).sublime-keymap",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/test_state.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_dd.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/utils.py",
+		"/C/Users/guillermo/utilities/sublime text 3/Data/Packages/User/Preferences.sublime-settings",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/xactions.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/jump_list_cmds.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/units.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/plugins/plugins.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/plugins/__init__.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/xsupport_mouse.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/.hgignore",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_g_g.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/xsupport.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/dot_file.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/cmd_defs.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.5.8.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/keys.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/abbrev.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_antilambda.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_l.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/_.swp",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__ctrl_x_and__ctrl_a.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test__vi_s.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/test_runner.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/data/Default.sublime-keymap_",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_find_paragraph_text_object.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/ex/test_move.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/VintageousEx Cmdline.JSON-tmLanguage",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/__init__.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.5.3.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_settings.py",
+		"/C/Users/guillermo/Documents/Dev/samples/foo.go",
+		"/c/go/src/pkg/bytes/buffer.go",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/commands/test_vi_big_b.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/README.md",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/registers.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/ex/test_range.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_marks.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_word_reverse.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_word_end.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_word.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/xmotions.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages.json",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/messages/3.0.0.txt",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_a_word.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/vi.text_objects in C:/Users/guillermo/utilities/sublime text 3/Data/Installed Packages/Vintageous.sublime-package",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/vi/settings.py",
+		"/C/Users/guillermo/Documents/Dev/samples/balanced.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/tests/vi/test_registers.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/ex/plat/windows.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous/close_project",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous-git/tests/vi/test_text_objects.py",
+		"/C/Users/guillermo/Documents/Dev/sublime-packages/Vintageous-git/tests/vi/test_registers.py"
+	],
+	"find":
+	{
+		"height": 27.0
+	},
+	"find_in_files":
+	{
+		"height": 277.0,
+		"where_history":
+		[
+			"*.py",
+			""
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"Installation",
+			"Overview",
+			"result_file_regex",
+			"get",
+			"getter",
+			"w",
+			"+(\\",
+			"\\w",
+			"outs",
+			"s",
+			"f",
+			"self",
+			"output_view",
+			"class output",
+			"output_panel",
+			"get_startupinfo",
+			"IsWindows",
+			"plat",
+			"def",
+			"fileName",
+			"do_lint",
+			"debug",
+			"_make_logger",
+			"new_logger",
+			"log",
+			"get_logging_level",
+			"make_logger",
+			"get_logger",
+			"def",
+			"region_name",
+			"poof",
+			"dart-sdk",
+			"col_at",
+			"visual_repeat_data",
+			"_vi_dot",
+			"row_count",
+			"first_sel",
+			"def first_sel",
+			"first_sel",
+			"visual_sel",
+			"restore_visual_data",
+			"pt",
+			"ViMoveBySquareBracketUp",
+			"start",
+			"G_BIG_C",
+			"count",
+			"joined",
+			"merged_fragments",
+			"merge_fragments",
+			"showmini",
+			"settings",
+			"must_",
+			"noable",
+			"f",
+			"func",
+			"times",
+			"foo",
+			"indent_from_pt",
+			"end",
+			"self.",
+			"paste_locations",
+			"locs",
+			"paste_locations",
+			"state",
+			"VintageState",
+			"vstate",
+			"VintageState",
+			"State",
+			"VintageState",
+			"State",
+			"VintageState",
+			"value",
+			"000",
+			"xpos =",
+			"reset_command_data",
+			"update_xpos",
+			"xpos =",
+			"update_xpos",
+			"IrreversibleTextCommand",
+			"pt",
+			"1",
+			"_vi_j",
+			"soft_eol",
+			"end",
+			"test_data",
+			"args",
+			"R((",
+			"target_pt",
+			" =",
+			"target_pt",
+			"view",
+			"target_pt",
+			"tags",
+			"linewise",
+			"HELLO",
+			"merged_fragmens",
+			"sel_frag",
+			"actual",
+			"cmd_params",
+			"register_content",
+			"initial_text",
+			"word_ends",
+			"  cat",
+			"BYE, BYE",
+			"kwargs",
+			"bee",
+			"find",
+			"test_data",
+			"TESTS_SEARCH_TAG_FORWARD",
+			", ",
+			"sels",
+			"DRAFT",
+			" [",
+			"find_tag_text_object",
+			"find_tag",
+			"pt.b",
+			"s",
+			"a",
+			", ",
+			"find_containing_tag",
+			"pattern",
+			"end_tag",
+			"search_tag_forward",
+			"(a)",
+			"pattern",
+			"start",
+			"=(",
+			"args"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"negatable",
+			"State",
+			"\\1\\2\n\\1    super().setUp()",
+			"ViewTest",
+			"ViDecrement",
+			"ViIncrement",
+			"assign(seq=\\1, modes=\\2",
+			"assign(seq=\\1, modes=\\2)",
+			"keys.assign",
+			"resolve",
+			"translate(",
+			"seqs.XXX",
+			"@keys.register(keys=[(modes.NORMAL, seqs.L),\n                     (modes.VISUAL, seqs.L),\n                     (modes.VISUAL_LINE, seqs.L),\n                     (modes.VISUAL_BLOCK, seqs.L)])\nclass",
+			"ViMotionDef",
+			"ViMissingCommandDef",
+			"ViCommandDef",
+			"commands",
+			"ViChangeToUpperCaseByLines",
+			"ViChangeToUpperCaseByChars",
+			"ViRightDeleteChars",
+			"input_parser(self, state):",
+			"StShowSwitchProject",
+			"StToggleSidebar",
+			"\"\"\"\\n\\n    def",
+			"\"\"\"\\n\\n      ",
+			"\\1\"\"\"\\n    Vim: `jjj`\\n    \"\"\"\\n    ",
+			"\\1\"\"\"\\n    Vim: `jjj`\\n    \"\"\"\\n",
+			"\"\"\"\\n    Vim: `jjj`\\n    \"\"\"\\n",
+			"\\1    \"\"\"\\n    Vim: `jjj`\\n    \"\"\"\"\\n",
+			"ViInvertCaseByChars",
+			"ViSubstituteByLines",
+			"ViInvertCaseByChars",
+			"ViInvertCaseByLines",
+			"ViChangeToLowerCaseByLines",
+			"ViChangeToLowerCaseByChars",
+			"ViChangeToLowerCaseByLines",
+			"ViChangeToLowerCaseByChars",
+			"ViChangeByChars",
+			"ViYankByChars",
+			"ViDeleteForward",
+			"ViCommandBase",
+			"StShowGotoAnything",
+			"StShowCommandPalette",
+			"ViDeleteByChars",
+			"St\\1",
+			"StClearBookmarks",
+			"StToggleBookmark",
+			"StGotoDefinition",
+			"StGotoSymbolInFile",
+			"StGotoSymbolInProject",
+			"StFinInFiles",
+			"\\n\\n\\nclass",
+			"\\nclass",
+			"last_char_search_command",
+			"to_bare_command_name",
+			"U",
+			", \"type\": \"term\"},",
+			", \"filename\": \"hw-glossary\",",
+			", \"project-name\": \"hw-glossary\",",
+			", \"project-container\": \"hw-glossary\",",
+			", \"platform\": \"wiiu\",",
+			"\", \"language\": \"\\1\",",
+			"EU_\\1",
+			"from unittest.mock",
+			"from unittest import mock",
+			", "
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "Home.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 137,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								76,
+								76
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"vintage":
+							{
+								"_vintageous_glue_until_normal_mode": false,
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"normal_insert_count": "1",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									"d",
+									"mode_normal",
+									[
+										7,
+										0,
+										"mode_visual_line"
+									]
+								],
+								"sequence": "",
+								"xpos": 16
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/Dart.sublime-project",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 94,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								19,
+								19
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/JavaScript/JSON.tmLanguage",
+							"translate_tabs_to_spaces": false,
+							"vintage":
+							{
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"partial_sequence": "",
+								"register": "\"",
+								"sequence": "",
+								"xpos": 8
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "BuildSystem.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 214,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								213,
+								213
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"vintage":
+							{
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									":",
+									"mode_normal",
+									null
+								],
+								"sequence": "",
+								"xpos": 27
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 6.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 4,
+					"type": "text"
+				},
+				{
+					"buffer": 3,
+					"file": "Linter.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1159,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"vintage":
+							{
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									":",
+									"mode_normal",
+									null
+								],
+								"sequence": "",
+								"xpos": 0
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 5,
+					"type": "text"
+				},
+				{
+					"buffer": 4,
+					"file": "Overview.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1143,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								756,
+								756
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"vintage":
+							{
+								"_vintageous_glue_until_normal_mode": false,
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"normal_insert_count": "1",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									":",
+									"mode_normal",
+									null
+								],
+								"sequence": "",
+								"xpos": 0
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 3,
+					"type": "text"
+				},
+				{
+					"buffer": 5,
+					"file": "Installation.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1526,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1525,
+								1525
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"vintage":
+							{
+								"_vintageous_glue_until_normal_mode": false,
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"normal_insert_count": "1",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									":",
+									"mode_normal",
+									null
+								],
+								"sequence": "",
+								"xpos": 40
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 25.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 6,
+					"type": "text"
+				}
+			]
+		},
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "Home.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 137,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								137,
+								137
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"vintage":
+							{
+								"_vintageous_glue_until_normal_mode": false,
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"normal_insert_count": "1",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									"d",
+									"mode_normal",
+									[
+										7,
+										0,
+										"mode_visual_line"
+									]
+								],
+								"sequence": "",
+								"xpos": 16
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 7,
+					"type": "text"
+				},
+				{
+					"buffer": 6,
+					"file": "/C/Users/guillermo/Documents/Dev/sublime-packages/dart-sublime-bundle/README.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 3888,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								950,
+								950
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true,
+							"vintage":
+							{
+								"_vintageous_glue_until_normal_mode": false,
+								"_vintageous_gluing_sequence": false,
+								"_vintageous_non_interactive": false,
+								"action": null,
+								"action_count": "",
+								"capture_register": false,
+								"mode": "mode_normal",
+								"motion": null,
+								"motion_count": "",
+								"normal_insert_count": "1",
+								"partial_sequence": "",
+								"register": "\"",
+								"repeat_data":
+								[
+									"vi",
+									":",
+									"mode_normal",
+									null
+								],
+								"sequence": "",
+								"xpos": 0
+							}
+						},
+						"translation.x": 0.0,
+						"translation.y": 646.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 27.0
+	},
+	"input":
+	{
+		"height": 40.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			],
+			[
+				1,
+				0,
+				2,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			0.5,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": false,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"project": "Dart - Wiki.sublime-project",
+	"replace":
+	{
+		"height": 50.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"selected_items":
+		[
+			[
+				"darsublime",
+				"dart-sublime-bundle\\Dart.sublime-project"
+			],
+			[
+				"",
+				"dart-sublime-bundle.wiki\\GettingStarted.md"
+			],
+			[
+				"over",
+				"dart-sublime-bundle.wiki\\Overview.md"
+			],
+			[
+				"build",
+				"dart-sublime-bundle.wiki\\BuildSystem.md"
+			],
+			[
+				"linter",
+				"dart-sublime-bundle.wiki\\Linter.md"
+			],
+			[
+				"md",
+				"dart-sublime-bundle.wiki\\Linter.md"
+			],
+			[
+				"install",
+				"dart-sublime-bundle.wiki\\Installation.md"
+			],
+			[
+				"instal",
+				"dart-sublime-bundle.wiki\\Installation.md"
+			],
+			[
+				"buil",
+				"dart-sublime-bundle.wiki\\BuildSystem.md"
+			],
+			[
+				"home",
+				"dart-sublime-bundle.wiki\\Home.md"
+			],
+			[
+				"builsy",
+				"dart-sublime-bundle.wiki\\BuildSystem.md"
+			],
+			[
+				"readm",
+				"dart-sublime-bundle\\README.md"
+			],
+			[
+				"encod",
+				"lib\\encoding.py"
+			],
+			[
+				"enco",
+				"C:\\Users\\guillermo\\Utilities\\Sublime Text 3\\encoding.py"
+			],
+			[
+				"pu",
+				"pub_support.py"
+			],
+			[
+				"dartli",
+				"dartlint.py"
+			],
+			[
+				"path",
+				"lib\\path.py"
+			],
+			[
+				"darlin",
+				"dartlint.py"
+			],
+			[
+				"change",
+				"CHANGELOG.txt"
+			],
+			[
+				"tmlan",
+				"Support\\Dart.tmLanguage"
+			],
+			[
+				"subuild",
+				"Support\\Dart.sublime-build"
+			],
+			[
+				"pubs",
+				"pub_support.py"
+			],
+			[
+				"dartm",
+				"Support\\Dart.tmLanguage"
+			],
+			[
+				"ya",
+				"Support\\Dart.YAML-tmLanguage"
+			],
+			[
+				"yaml",
+				"Support\\Dart.YAML-tmLanguage"
+			],
+			[
+				"sy",
+				"Support\\Symbol List.tmPreferences"
+			],
+			[
+				"syyaml",
+				"Support\\Symbol List.YAML-tmPreferences"
+			],
+			[
+				"syli",
+				"Support\\Symbol List.YAML-tmPreferences"
+			],
+			[
+				"sym",
+				"Support\\Symbol List.tmPreferences"
+			],
+			[
+				"syl",
+				"Support\\Symbol List.tmPreferences"
+			],
+			[
+				"sylist",
+				"Support\\Symbol List.tmPreferences"
+			],
+			[
+				"tmlange",
+				"Support\\Dart.tmLanguage"
+			],
+			[
+				"panl",
+				"lib\\panels.py"
+			],
+			[
+				"dar",
+				"dartlint.py"
+			],
+			[
+				"panel",
+				"lib\\panels.py"
+			],
+			[
+				"da",
+				"dartlint.py"
+			],
+			[
+				"dartlin",
+				"Support\\Dart.sublime-settings"
+			],
+			[
+				"panels",
+				"lib\\panels.py"
+			],
+			[
+				"pla",
+				"lib\\plat.py"
+			],
+			[
+				"pub",
+				"pub_support.py"
+			],
+			[
+				"hello",
+				"hello.dart"
+			],
+			[
+				"darlint",
+				"dartlint.py"
+			],
+			[
+				"plat",
+				"lib\\plat.py"
+			],
+			[
+				"pubsu",
+				"pub_support.py"
+			],
+			[
+				"tests",
+				"tests\\test_dartlint.py"
+			],
+			[
+				"libpath",
+				"lib\\path.py"
+			],
+			[
+				"darli",
+				"dartlint.py"
+			],
+			[
+				"projec",
+				"Dart.sublime-project"
+			],
+			[
+				"dart",
+				"dartlint.py"
+			],
+			[
+				"readme",
+				"README.md"
+			],
+			[
+				"dartline",
+				"Support\\Dart.sublime-settings"
+			],
+			[
+				"hell",
+				"hello.dart"
+			],
+			[
+				"hel",
+				"hello.dart"
+			],
+			[
+				"dartsett",
+				"Support\\Dart.sublime-settings"
+			],
+			[
+				"__",
+				"__init__.py"
+			],
+			[
+				"__init",
+				"__init__.py"
+			],
+			[
+				"dartlint",
+				"dartlint.py"
+			],
+			[
+				"darl",
+				"dartlint.py"
+			],
+			[
+				"__ini",
+				"__init__.py"
+			],
+			[
+				"init",
+				"__init__.py"
+			],
+			[
+				"___",
+				"__init__.py"
+			],
+			[
+				"darsetings",
+				"Support\\Dart.sublime-settings"
+			],
+			[
+				"foo",
+				"foo.dart"
+			],
+			[
+				"fo",
+				"foo.dart"
+			],
+			[
+				"darsbui",
+				"Support\\Dart.sublime-build"
+			],
+			[
+				"darsubuil",
+				"Support\\Dart.sublime-build"
+			],
+			[
+				"dartsettings",
+				"Support\\Dart.sublime-settings"
+			],
+			[
+				"prje",
+				"Dart.sublime-project"
+			],
+			[
+				"commcomple",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\dart-sublime-bundle\\Support\\Comments.sublime-completions"
+			],
+			[
+				"tms",
+				"Snippets\\class.tmSnippet"
+			],
+			[
+				"libra",
+				"Snippets\\library.tmSnippet"
+			],
+			[
+				"un",
+				"untitled"
+			],
+			[
+				"tml",
+				"Support\\Dart.tmLanguage"
+			],
+			[
+				"dartset",
+				"Support\\Dart.sublime-settings"
+			],
+			[
+				"commenin",
+				"Support\\Comment - Inside.sublime-completions"
+			],
+			[
+				"comme",
+				"Support\\Comments.sublime-completions"
+			],
+			[
+				"dyaml",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\dart-sublime-bundle\\Dart.YAML-tmLanguage"
+			],
+			[
+				"main",
+				"Support\\Main.sublime-menu"
+			],
+			[
+				"unt",
+				"untitled"
+			],
+			[
+				"tmpref",
+				"Symbol List.tmPreferences"
+			],
+			[
+				"unte",
+				"untitled"
+			],
+			[
+				"s",
+				"Symbol List.tmPreferences"
+			],
+			[
+				"cop",
+				"Comments.tmPreferences"
+			],
+			[
+				"co",
+				"// Copyright (c) 2014, the Dart project authors."
+			],
+			[
+				"tmla",
+				"Dart.tmLanguage"
+			],
+			[
+				"json",
+				"Dart.JSON-tmLanguage"
+			],
+			[
+				"dartyam",
+				"Dart.YAML-tmLanguage"
+			],
+			[
+				"tmlang",
+				"Dart.tmLanguage"
+			],
+			[
+				"lorem",
+				"lorem ipsum dolor sit amet, consectetur adipisicin"
+			],
+			[
+				"state",
+				"state.py"
+			],
+			[
+				"xaction",
+				"xactions.py"
+			],
+			[
+				"cmdef",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"cmdefs",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"lo",
+				"lorem ipsum dolor sit amet, consectetur adipisicin"
+			],
+			[
+				"tebwoend",
+				"tests\\vi\\test_move_by_word_ends.py"
+			],
+			[
+				"utils",
+				"vi\\utils.py"
+			],
+			[
+				"3512",
+				"messages\\3.5.12.txt"
+			],
+			[
+				"changes",
+				"CHANGES.txt"
+			],
+			[
+				"teke",
+				"tests\\vi\\test_keys.py"
+			],
+			[
+				"defa",
+				"Default.sublime-keymap"
+			],
+			[
+				"keys",
+				"vi\\keys.py"
+			],
+			[
+				"xmo",
+				"xmotions.py"
+			],
+			[
+				"xmot",
+				"xmotions.py"
+			],
+			[
+				"cmddef",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"texo",
+				"vi\\text_objects.py"
+			],
+			[
+				"xmotions",
+				"xmotions.py"
+			],
+			[
+				"inpu",
+				"vi\\inputs.py"
+			],
+			[
+				"cmde",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"input",
+				"vi\\inputs.py"
+			],
+			[
+				"vimdef",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"tesrun",
+				"test_runner.py"
+			],
+			[
+				"teskey",
+				"tests\\vi\\test_keys.py"
+			],
+			[
+				"texob",
+				"vi\\text_objects.py"
+			],
+			[
+				"testex",
+				"tests\\vi\\test_text_objects.py"
+			],
+			[
+				"a",
+				"abc"
+			],
+			[
+				"teo",
+				"vi\\text_objects.py"
+			],
+			[
+				"tetext",
+				"tests\\vi\\test_text_objects.py"
+			],
+			[
+				"tevij",
+				"tests\\commands\\test__vi_j.py"
+			],
+			[
+				"testtextob",
+				"tests\\vi\\test_text_objects.py"
+			],
+			[
+				"texto",
+				"vi\\text_objects.py"
+			],
+			[
+				"xact",
+				"xactions.py"
+			],
+			[
+				"kes",
+				"vi\\keys.py"
+			],
+			[
+				"mdefs",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"xactions",
+				"xactions.py"
+			],
+			[
+				"cmdfs",
+				"vi\\cmd_defs.py"
+			],
+			[
+				"tesvibigs",
+				"tests\\commands\\test__vi_big_s.py"
+			],
+			[
+				"vicomma",
+				"Vintageous.sublime-commands"
+			],
+			[
+				"3.5.11",
+				"messages\\3.5.11.txt"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 599.0,
+		"selected_items":
+		[
+			[
+				"dar",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\dart-sublime-bundle\\Dart.sublime-project"
+			],
+			[
+				"defa",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Default\\Sublime - Default.sublime-project"
+			],
+			[
+				"default",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Default\\Sublime - Default.sublime-project"
+			],
+			[
+				"vintageous",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous\\Vintageous.sublime-project"
+			],
+			[
+				"defaul",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Default\\Sublime - Default.sublime-project"
+			],
+			[
+				"sudefa",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Default\\Sublime - Default.sublime-project"
+			],
+			[
+				"plug",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"surr",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"surro",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"surrou",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"surroud",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"surround",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"vinplug",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"vintplug",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"vipl",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"viplu",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"vinsurroun",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Plugin_Surround\\Vintageous_Plugin_Surround.sublime-project"
+			],
+			[
+				"wiki",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Wiki\\Vintageous Wiki.sublime-project"
+			],
+			[
+				"fsha",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\fsharpbinding-new-new-new\\sublimetext\\FSharp.sublime-project"
+			],
+			[
+				"ela",
+				"C:\\Users\\guillermo\\Documents\\Dev\\elas\\Elastic Search Driver (Go).sublime-project"
+			],
+			[
+				"viwi",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Wiki\\Vintageous Wiki.sublime-project"
+			],
+			[
+				"vius",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous\\Vintageous.sublime-project"
+			],
+			[
+				"vinus",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous\\Vintageous.sublime-project"
+			],
+			[
+				"viwik",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous_Wiki\\Vintageous Wiki.sublime-project"
+			],
+			[
+				"viold",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous-old\\Vintageous.sublime-project"
+			],
+			[
+				"wi",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous-Wiki-New\\Vintageous Wiki.sublime-project"
+			],
+			[
+				"wik",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous.wiki\\Vintageous Wiki.sublime-project"
+			],
+			[
+				"vinwik",
+				"C:\\Users\\Guillermo\\Documents\\Dev\\Sublime Packages\\Vintageous.wiki\\Vintageous Wiki.sublime-workspace"
+			],
+			[
+				"vus",
+				"C:\\Users\\Guillermo\\Documents\\Dev\\sublime-packages\\Vintageous\\Vintageous.sublime-project"
+			],
+			[
+				"vi3",
+				"C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\Vintageous-3\\Vintageous 3.sublime-project"
+			],
+			[
+				"cius",
+				"C:\\Users\\DELOPGUI\\Small Apps\\Sublime Text 3\\Data\\Packages\\User\\Projects\\Dart - Source Code.sublime-workspace"
+			],
+			[
+				"ivus",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\sublime-packages\\Vintageous\\Vintageous.sublime-project"
+			],
+			[
+				"vin",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\sublime-packages\\Vintageous\\Vintageous.sublime-project"
+			],
+			[
+				"ni",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\niidl\\Niidl - html.sublime-workspace"
+			],
+			[
+				"niexpo",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\niidl\\Niidl - exporters.sublime-workspace"
+			],
+			[
+				"niie",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\niidl\\Niidl.sublime-project"
+			],
+			[
+				"nihs",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\niidl\\Niidl - html.sublime-workspace"
+			],
+			[
+				"",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\niidl\\Niidl.sublime-project"
+			],
+			[
+				"aap",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\sublime-packages\\AAAPT\\AAAPT.sublime-project"
+			],
+			[
+				"app",
+				"C:\\Users\\DELOPGUI\\Documents\\Devel\\sublime-packages\\AAAPT\\AAAPT.sublime-project"
+			],
+			[
+				"dsu",
+				"C:\\Users\\DELOPGUI\\Small Apps\\Sublime Text 3\\Data\\Packages\\User\\Projects\\Dart Sublime Package.sublime-project"
+			]
+		],
+		"width": 455.0
+	},
+	"select_symbol":
+	{
+		"height": 358.0,
+		"selected_items":
+		[
+			[
+				"_vi_dot",
+				"_vi_dot"
+			],
+			[
+				"_vi_u",
+				"_vi_u"
+			],
+			[
+				"ViUpper",
+				"ViChangeToUpperCaseByChars"
+			],
+			[
+				"restorevisual",
+				"ViRestoreVisualSelections"
+			],
+			[
+				"sqre",
+				"vi_left_square_bracket"
+			],
+			[
+				"_vi_p",
+				"_vi_p"
+			],
+			[
+				"_vi_big_p",
+				"_vi_big_p"
+			],
+			[
+				"enternorma",
+				"_enter_normal_mode_impl"
+			],
+			[
+				"_vi_enter_nor",
+				"Test_vi_enter_normal_mode__SingleSelection__LeftRoRight"
+			],
+			[
+				"_vi_c",
+				"_vi_c"
+			],
+			[
+				"_vi_w",
+				"_vi_w"
+			],
+			[
+				"enter visual line mode",
+				"ViEnterVisualLineMode"
+			],
+			[
+				"viundin",
+				"ViUnindent"
+			],
+			[
+				"viindent",
+				"ViIndentLine"
+			],
+			[
+				"_vi_gq",
+				"_vi_gq"
+			],
+			[
+				"viin",
+				"ViIndent"
+			],
+			[
+				"vibiga",
+				"_vi_big_a"
+			],
+			[
+				"viinden",
+				"ViIndent"
+			],
+			[
+				"viIndenli",
+				"ViIndentLine"
+			],
+			[
+				"vipaster",
+				"ViPasteAfter"
+			],
+			[
+				"vipastebef",
+				"ViPasteBefore"
+			],
+			[
+				"yank",
+				"ViYankByChars"
+			],
+			[
+				"viyank",
+				"ViYankLine"
+			],
+			[
+				"vipastafter",
+				"ViPasteAfter"
+			],
+			[
+				"paste",
+				"ViPasteAfter"
+			],
+			[
+				"gotomark",
+				"ViGotoMark"
+			],
+			[
+				"vimark",
+				"ViSetMark"
+			],
+			[
+				"upxpos",
+				"update_xpos"
+			],
+			[
+				"_vi_j",
+				"_vi_j"
+			],
+			[
+				"update_xpos",
+				"update_xpos"
+			],
+			[
+				"irreve",
+				"IrreversibleTextCommand"
+			],
+			[
+				"enternormalmode",
+				"_enter_normal_mode"
+			],
+			[
+				"exmap",
+				"ExMap"
+			],
+			[
+				"Vimotiondef",
+				"ViMotionDef"
+			],
+			[
+				"Vimotiodef",
+				"ViMotionDef"
+			],
+			[
+				"_vi_o",
+				"_vi_o"
+			],
+			[
+				"updaxpos",
+				"update_xpos"
+			],
+			[
+				"vicommabase",
+				"ViTextCommandBase"
+			],
+			[
+				"updatexpos",
+				"update_xpos"
+			],
+			[
+				"_vi_yy",
+				"_vi_yy"
+			],
+			[
+				"_vi_y",
+				"_vi_y"
+			],
+			[
+				"_vi_big_e",
+				"_vi_big_e"
+			],
+			[
+				"_vi_e",
+				"_vi_e"
+			],
+			[
+				"testtag",
+				"Test_TagSearch"
+			],
+			[
+				"_enter_insertmode",
+				"_enter_insert_mode"
+			],
+			[
+				"enter_normal_mode",
+				"enter_normal_mode"
+			],
+			[
+				"_vi_big_w",
+				"_vi_big_w"
+			],
+			[
+				"vibige",
+				"_vi_big_e"
+			],
+			[
+				"vi_big_x",
+				"_vi_big_x"
+			],
+			[
+				"_vi_x",
+				"_vi_x"
+			],
+			[
+				"vibigx",
+				"_vi_big_x"
+			],
+			[
+				"vipercent",
+				"_vi_percent"
+			],
+			[
+				"viperce",
+				"_vi_percent"
+			],
+			[
+				"viseletextob",
+				"_vi_select_text_object"
+			],
+			[
+				"vipercen",
+				"_vi_percent"
+			],
+			[
+				"texto",
+				"ViATextObject"
+			],
+			[
+				"percet",
+				"_vi_percent"
+			],
+			[
+				"word_end",
+				"word_ends"
+			],
+			[
+				"vienternomo",
+				"ViEnterNormalMode"
+			],
+			[
+				"exdelete",
+				"ExDelete"
+			],
+			[
+				"Test_yank",
+				"Test_yank"
+			],
+			[
+				"_vi_g_j",
+				"_vi_g_j"
+			],
+			[
+				"temaaddre",
+				"Test_Mappings_AddingAndRemoving"
+			],
+			[
+				"TestMappex",
+				"Test_Mapping_Expanding"
+			],
+			[
+				"WriteToBu",
+				"WriteToBuffer"
+			],
+			[
+				"viaddtonu",
+				"ViAddToNumber"
+			],
+			[
+				"virepea",
+				"ViRepeat"
+			],
+			[
+				"virepeat",
+				"ViRepeat"
+			],
+			[
+				"virechara",
+				"ViReplaceCharacters"
+			],
+			[
+				"rightbra",
+				"_vi_right_brace"
+			],
+			[
+				"vireplacecharacters",
+				"ViReplaceCharacters"
+			],
+			[
+				"entervisualmode",
+				"ViEnterVisualMode"
+			],
+			[
+				"vimodelines",
+				"ViMoveDownByLines"
+			],
+			[
+				"seqtocom",
+				"seq_to_command"
+			],
+			[
+				"viselecj",
+				"_vi_select_j"
+			],
+			[
+				"_vi_unders",
+				"_vi_underscore"
+			],
+			[
+				"transla",
+				"translate_char"
+			],
+			[
+				"queimp",
+				"_vi_question_mark_impl"
+			],
+			[
+				"lastcharsecom",
+				"last_char_search_command"
+			],
+			[
+				"SearchChar",
+				"ViSearchCharForward"
+			],
+			[
+				"vislasimp",
+				"_vi_slash_impl"
+			],
+			[
+				"viredo",
+				"ViRedo"
+			],
+			[
+				"Irrever",
+				"IrreversibleTextCommand"
+			],
+			[
+				"eval",
+				"eval"
+			],
+			[
+				"presskey",
+				"PressKey"
+			],
+			[
+				"_vi_dollar",
+				"_vi_dollar"
+			],
+			[
+				"toeol",
+				"ViMoveToEol"
+			],
+			[
+				"presske",
+				"PressKeys"
+			],
+			[
+				"presskeys",
+				"PressKeys"
+			],
+			[
+				"_vi_slash",
+				"_vi_slash"
+			],
+			[
+				"searchforwar",
+				"ViSearchForward"
+			],
+			[
+				"searchcharfor",
+				"ViSearchCharForward"
+			],
+			[
+				"Visearchharfor",
+				"ViSearchCharForward"
+			],
+			[
+				"visearchcharf",
+				"ViSearchCharForward"
+			],
+			[
+				"preskey",
+				"PressKey"
+			],
+			[
+				"vi_a",
+				"_vi_a"
+			],
+			[
+				"Mapping",
+				"Mapping"
+			],
+			[
+				"getcur",
+				"get_current"
+			],
+			[
+				"_vi_biga",
+				"_vi_big_a"
+			],
+			[
+				"VIateol",
+				"ViInsertAtEol"
+			],
+			[
+				"vihalf",
+				"ViMoveHalfScreenUp"
+			],
+			[
+				"vi_g_big_j",
+				"vi_g_big_j"
+			],
+			[
+				"viatrigh",
+				"ViActivatePaneToTheRigth"
+			],
+			[
+				"_vi_big_a",
+				"_vi_big_a"
+			],
+			[
+				"_vi_a",
+				"_vi_a"
+			],
+			[
+				"vigbigh",
+				"vi_g_big_h"
+			],
+			[
+				"exunma",
+				"ExUnmap"
+			],
+			[
+				"_vi_ge",
+				"_vi_ge"
+			],
+			[
+				"exabbre",
+				"ExAbbreviate"
+			],
+			[
+				"excdcom",
+				"ExCdCommand"
+			],
+			[
+				"adreparse",
+				"AddressParser"
+			],
+			[
+				"_vi_visualu",
+				"_vi_visual_u"
+			],
+			[
+				"_vi_bigu",
+				"_vi_visual_big_u"
+			],
+			[
+				"_vi_big_u",
+				"_vi_visual_big_u"
+			],
+			[
+				"_vi_tilde",
+				"_vi_tilde"
+			],
+			[
+				"_vi_s",
+				"_vi_s"
+			],
+			[
+				"vizero",
+				"_vi_zero"
+			],
+			[
+				"vibigs",
+				"_vi_big_s_action"
+			],
+			[
+				"vireverfindn",
+				"_vi_reverse_find_in_line"
+			],
+			[
+				"vi_u",
+				"vi_u"
+			],
+			[
+				"preskeys",
+				"PressKeys"
+			],
+			[
+				"exsus",
+				"ExSubstitute"
+			],
+			[
+				"_vi_d",
+				"_vi_d"
+			],
+			[
+				"_vi_goto_s",
+				"_vi_go_to_symbol"
+			],
+			[
+				"vi_gd",
+				"vi_gd"
+			],
+			[
+				"_vi_big_c",
+				"_vi_big_c"
+			],
+			[
+				"_vi_big_s",
+				"_vi_big_s_action"
+			],
+			[
+				"vi_big_s",
+				"vi_big_s"
+			]
+		],
+		"width": 536.0
+	},
+	"settings":
+	{
+		"_vintageous_last_buffer_search": "build sy",
+		"_vintageous_last_char_search_command": "vi_big_f",
+		"_vintageous_last_character_search": "S",
+		"_vintageous_reset_during_init": true,
+		"vintage":
+		{
+			"_cmdline_cd": "C:\\Users\\guillermo\\Documents\\Dev\\sublime-packages\\dart-sublime-bundle.wiki"
+		}
+	},
+	"show_minimap": false,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 343.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
