@@ -1,14 +1,4 @@
-WIP
-
-## Overview
-## Getting Started
-## Installation
-### Using Package Control
-### Manually
-## Using the Build System
-## Using the Linter
-### Getting Started
-### Configuration
-### Customizing Highlight Colors
-### Linter Popup Configuration
-
+#### [Overview][Overview]
+#### [Installation][Installation]
+#### [Using the Build System][BuildSystem]
+#### [Using the Linter][Linter]
