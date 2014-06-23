@@ -2,3 +2,4 @@
 #### [Installation](Installation)
 #### [Using the Build System](Build System)
 #### [Using the Linter](Linter)
+#### [Editing Language File](Editing Language File)
