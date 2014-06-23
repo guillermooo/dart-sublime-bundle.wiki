@@ -1,4 +1,4 @@
-# Editing Dart Sublime Language File
+# Editing Sublime Language File
 
 If you are interested in editing the language syntax file for this project you will need to first generate the YAML file to edit on, and then convert the YAML file back to `Dart.tmLanguage`.
 
