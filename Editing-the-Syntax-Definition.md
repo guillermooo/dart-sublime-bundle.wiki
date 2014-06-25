@@ -10,12 +10,14 @@ Why? If you are interested in editing the Dart syntax definition in Sublime
 Text, you will most likely find it easier to first generate a more readable
 YAML file for editing, and then convert it back to *Dart.tmLanguage*.
 
+
 #### Generating *Dart.YAML-tmLanguage* from *Dart.tmLanguage*
 
 1. Clone this repo on your local machine
 2. Open *Dart.tmLanguage* in Sublime Text
 3. Open the command palette (<kbd>Ctrl+P</kbd>)
 4. Select **z:AAAPackageDev: Convert to YAML and Rearrange Syntax Definition**
+
 
 #### Converting *Dart.YAML-tmLanguage* to *Dart.tmLanguage*
 
@@ -24,5 +26,8 @@ YAML file for editing, and then convert it back to *Dart.tmLanguage*.
 3. Open the command palette (<kbd>Ctrl+P</kbd>)
 4. Select **`z:AAAPackageDev: Convert (YAML, JSON, PList) to...`***
 
-When you're done editing the syntax file, **rembember to delete *Dart.YAML-tmLanguage*.**
-**Don't commit** *Dart.YAML-tmLanguage*.
+
+### Deleting Temporary Files
+
+When you're done editing the syntax file, rembember to delete *Dart.YAML-tmLanguage*.
+**Don't commit *Dart.YAML-tmLanguage*.**
