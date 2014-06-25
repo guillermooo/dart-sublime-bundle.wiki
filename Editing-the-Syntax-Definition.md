@@ -1,14 +1,28 @@
-# Editing Sublime Language File
+### Getting Started
 
-If you are interested in editing the language syntax file for this project you will need to first generate the YAML file to edit on, and then convert the YAML file back to `Dart.tmLanguage`.
+Follow these steps for the most convenient way of editing the Dart syntax
+definition:
 
-### Generating `Dart.YAML-tmLanguage` from `Dart.tmLanguage`
+- Install [Package Control](https://sublime.wbond.net/installation)
+- Using Package Control, install [AAAPackageDev](https://github.com/SublimeText/AAAPackageDev)
+
+Why? If you are interested in editing the Dart syntax definition in Sublime
+Text, you will most likely find it easier to first generate a more readable
+YAML file for editing, and then convert it back to *Dart.tmLanguage*.
+
+#### Generating *Dart.YAML-tmLanguage* from *Dart.tmLanguage*
+
 1. Clone this repo on your local machine
-2. Make sure you have the [AAAPackageDev](https://github.com/SublimeText/AAAPackageDev) package installed on Sublime Text
-3. Open `Dart.tmLanguage` in Sublime
-4. Open the command palette and select the command `z:AAAPackageDev: Convert to YAML and Rearrange Syntax Definition`
+2. Open *Dart.tmLanguage* in Sublime Text
+3. Open the command palette (<kbd>Ctrl+P</kbd>)
+4. Select **z:AAAPackageDev: Convert to YAML and Rearrange Syntax Definition**
 
-### Converting `Dart.YAML-tmLanguage` to `Dart.tmLanguage`
-1. Refer to steps 1 and 2 in the previous section
-2. Open `Dart-YAML-tmLanguage` in Sublime
-3. Open the command palette and select the command `z:AAAPackageDev: Convert (YAML, JSON, PList) to...`
+#### Converting *Dart.YAML-tmLanguage* to *Dart.tmLanguage*
+
+1. Refer to steps (1) and (2) in the previous section
+2. Open *Dart-YAML-tmLanguage* in Sublime Text
+3. Open the command palette (<kbd>Ctrl+P</kbd>)
+4. Select **`z:AAAPackageDev: Convert (YAML, JSON, PList) to...`***
+
+When you're done editing the syntax file, **rembember to delete *Dart.YAML-tmLanguage*.**
+**Don't commit** *Dart.YAML-tmLanguage*.
