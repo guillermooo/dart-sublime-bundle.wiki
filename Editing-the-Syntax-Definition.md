@@ -24,7 +24,7 @@ YAML file for editing, and then convert it back to *Dart.tmLanguage*.
 1. Refer to steps (1) and (2) in the previous section
 2. Open *Dart-YAML-tmLanguage* in Sublime Text
 3. Open the command palette (<kbd>Ctrl+P</kbd>)
-4. Select **`z:AAAPackageDev: Convert (YAML, JSON, PList) to...`***
+4. Select **z:AAAPackageDev: Convert (YAML, JSON, PList) to...**
 
 
 ### Deleting Temporary Files
