@@ -1,4 +1,4 @@
-#### Overview
+## Overview
 
 Basic Dart support for Sublime Text 3. These are the current features at a
 glance:
@@ -15,7 +15,7 @@ Most features are only active in files with a `.dart` extension.
 
 Check out or [introductory video][1] for a short tutorial on using this package.
 
---
+---
 
 ## Manual
 
