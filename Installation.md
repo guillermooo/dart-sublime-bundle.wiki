@@ -4,7 +4,7 @@ Follow these steps to take full advantage of this package.
 
 1. [Download and install the Dart SDK][sdk]
 2. Make sure the SDK's `bin` directory is on your PATH
-3. Set the `dartsdk_path` variable in your ST3 user settings
+3. Set `dartsdk_path` in your ST3 user settings (**command palette → Preferences: Dart Settings – User**)
 
 ##### Example:
 
