@@ -5,7 +5,10 @@
 The code linter is deactivated by default. To activate this feature you must
 set the `dartlint_active` setting to `true`.
 
-Always edit your settings in *Packages/User/Dart.sublime-settings*.
+Always edit your Dart settings in *Packages/User/Dart.sublime-settings*.
+
+To open this file, you can use the command palette (<kbd>Ctrl+Shift+P</kbd>), then
+select **Preferences: Dart Settings – User**.
 
 ##### Example:
 
