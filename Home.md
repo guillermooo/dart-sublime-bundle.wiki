@@ -27,6 +27,7 @@ you.
 #### [Installation](Installation)
 #### [Using the Build System](Build System)
 #### [Using the Linter](Linter)
+#### [About Settings](About Settings)
 
 ### For Developers
 
