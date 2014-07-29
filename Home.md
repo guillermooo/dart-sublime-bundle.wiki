@@ -32,8 +32,8 @@ you.
 
 If you want to help develop this package, read on. Contributions welcome!
 
-#### [Editing the Syntax Definition](Editing the Syntax Definition)
 #### [Running the Test Suite](Running the Test Suite)
+#### [Editing the Syntax Definition](Editing the Syntax Definition)
 
 
 [1]: http://news.dartlang.org/2013/02/using-dart-with-sublime-text.html
