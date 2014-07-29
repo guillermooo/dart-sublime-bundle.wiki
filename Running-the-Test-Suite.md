@@ -1,4 +1,4 @@
-### Running Tests in The CI Server
+### Running Tests in the CI Server
 
 This repository is connected to a Travis CI server. Every pull request and commit triggers a run of the test suite. You don't need to do anything in this case.
 
@@ -6,7 +6,7 @@ This repository is connected to a Travis CI server. Every pull request and commi
 
 While working on this package locally, it may be helpful to run the tests now and then. To do so, follow these steps:
 
-#### Activating The Development Build Systems
+#### Activating the Development Build Systems
 
 First, select **Tools → Build Systems → Run** from the menu.
 
@@ -16,7 +16,7 @@ This will activate the build systems specified in the *Dart.sublime-project*. Th
 
 Using the command palette (<kbd>Ctrl+Shift+P</kbd>), select **Build: Dart - Test (All)**.
 
-#### Running The Tests in The Current File
+#### Running the Tests in the Current File
 
 - Activate the corresponding file in Sublime Text.
 - Using the command palette, select **Build: Dart - Test (This File Only)**.
