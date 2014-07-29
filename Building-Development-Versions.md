@@ -16,7 +16,7 @@ In the future, it will be possible to build test-friendly versions using a build
 
 #### Building Versions Automatically
 
-Press <kbd>F7</kbd>. A new *Dart.sublime-package* will be output to *./dist* and copied to *<Data>/Installed Packages*.
+Press <kbd>F7</kbd>. A new *Dart.sublime-package* will be output to *./dist* and copied to *\<Data\>/Installed Packages*.
 
 
 #### Building Versions Manually
