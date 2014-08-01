@@ -2,7 +2,7 @@ You can run `pub` commands in several ways.
 
 #### Automatic
 
-Every time you save a *pubspec.yaml* file, `pub install` is run.
+Every time you save a *pubspec.yaml* file, `pub get` is run.
 
 
 #### Using Build Systems
