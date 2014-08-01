@@ -7,7 +7,7 @@ you.
 
 #### [Installation](Installation)
 #### [Using the Build System](Build System)
-#### [Using the Linter](Linter)
+#### [Enabling Error Checking](Linter)
 #### [Using `pub`](Using Pub)
 #### [About Settings](About Settings)
 
