@@ -1,5 +1,3 @@
-### Running `pub` commands
-
 You can run `pub` commands in several ways.
 
 #### Automatic
