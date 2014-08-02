@@ -8,9 +8,9 @@ While working on this package locally, it may be helpful to run the tests now an
 
 #### Activating the Development Build Systems
 
-First, select **Tools → Build Systems → Run** from the menu.
+First, make sure **Tools → Build Systems → Run** is selected in the main menu.
 
-This will activate the build systems specified in the *Dart.sublime-project*. These build systems are different to the ones included in *Support/Dart.build-system*. The second ones are meant for end-users, that is, developers working on dart code.
+This will activate the development build systems specified in the *Dart.sublime-project*. These build systems are different to the ones included in *Support/Dart.build-system*. The second ones are meant for end-users, that is, developers working on dart code.
 
 #### Running All Tests
 
