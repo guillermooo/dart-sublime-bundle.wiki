@@ -1,22 +1,3 @@
-## Overview
-
-Basic Dart support for Sublime Text 3. These are the current features at a
-glance:
-
-* Syntax highlighting
-* Comment/uncomment lines and text blocks
-* Snippets
-* JavaScript translation through `dart2js` using ST3's build system
-* Pub support to manage Dart packages
-* Code linting using `dartanalyzer`
-* Basic symbol navigation using ST3's built-in symbol indexing
-
-Most features are only active in files with a `.dart` extension.
-
-Check out or [introductory video][1] for a short tutorial on using this package.
-
----
-
 ## Manual
 
 ### For Users
@@ -26,7 +7,8 @@ you.
 
 #### [Installation](Installation)
 #### [Using the Build System](Build System)
-#### [Using the Linter](Linter)
+#### [Enabling Error Checking](Linter)
+#### [Using `pub`](Using Pub)
 #### [About Settings](About Settings)
 
 ### For Developers
