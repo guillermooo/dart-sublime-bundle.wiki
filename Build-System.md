@@ -1,7 +1,19 @@
-## Using the Build System
+## Using Built-In Build System Tasks
 
-<kbd>Ctrl+B</kbd>/<kbd>⌘+B</kbd> will run the `dart2js` compiler on the active
-file.
+The Dart package for Sublime Text includes a few predefined build tasks for
+Dart projects. Let's see how to use them.
 
-Browse other Dart commands via ST3's command pallete: `Run`, `Analyzer`,
-`pub install`, `pub update`…
+### Activating the Dart Build System
+
+In the latest version of this package, the build system is set to 'Dart'
+automatically when a Dart file becomes active. You can manually change the
+current build system in the main menu: **Tools → Build System**.
+
+###  Using Build Tasks
+
+The default build task will run `dartjs` on the active file. The default
+build task is run with <kbd>Ctrl</kbd>+<kbd>B</kbd> (<kbd>⌘</kbd>+<kbd>B</kbd>)
+or <kbd>F7</kbd>.
+
+You can browse other build tasks using the command palette and searching for
+'Dart', or, more quickly, by pressing <kbd>Ctrl</kbd>+<kbd>.</kbd>,<kbd>Ctrl</kbd>+<kbd>.</kbd>.

@@ -1,35 +1,36 @@
-## Getting Started
 
-Follow these steps to take full advantage of this package.
+To take full advantage of this package, follow these steps.
 
 1. [Download and install the Dart SDK][sdk]
-2. Make sure the SDK's `bin` directory is on your PATH
+2. Make sure the SDK's `bin` directory is on your `PATH`
 
 
 ## Dart Package Installation
 
-You can install the Dart package in two ways.
+You can install this Dart package in two ways.
+
 
 ### Using Package Control
 
-Installing through the [Package Control][1] plugin is the recommended way:
+Installing through [Package Control][1] is the recommended way:
 
-- Open the command palette (<kbd>Ctrl+Shift+P</kbd> or <kbd>⌘+Shift+P</kbd>)
+- Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>)
 - Type 'install'
 - Select **Package Control: Install Package**
 - Type 'Dart'
 - Select 'Dart'
 
 You may need to restart ST3 before you can start using all the features in the
-package.
+Dart package.
+
 
 ### Manually
 
 - Clone this repository
-- Copy its content to a new *Dart* directory inside *Packages*
+- Copy its content to a new *Dart* directory inside Sublime Text's *Packages* folder
 
-To quickly open your *Packages* folder, select **Preferences → Browse Packages**
-from the ST3 menu or use the command palette.
+To quickly find your *Packages* folder, select **Preferences → Browse Packages**
+from the ST3 menu or use the command palette ('Browse Packages').
 
 ---
 
@@ -41,6 +42,4 @@ Looking for an IDE experience? Try [Dart Editor][2], the
 [2]: http://www.dartlang.org/editor
 [3]: http://news.dartlang.org/2012/08/dart-plugin-for-eclipse-is-ready-for.html
 [4]: http://plugins.intellij.net/plugin/?id=6351
-[5]: http://github.com/dart-lang/dart-textmate-bundle
-[6]: http://news.dartlang.org/2013/02/using-dart-with-sublime-text.html
 [sdk]: http://www.dartlang.org/tools/sdk/

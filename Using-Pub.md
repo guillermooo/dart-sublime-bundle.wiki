@@ -11,4 +11,4 @@ Every time a *pubspec.yaml* file is activated, build tasks related to `pub`
 become available:
 
 - Press <kbd>F7</kbd> to run `pub install`.
-- From the command palette (<kbd>Ctrl+Shift+P</kbd>), select any **Build: Dart: \*** command.
+- From the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>), select any **Build: Dart: \*** command.
