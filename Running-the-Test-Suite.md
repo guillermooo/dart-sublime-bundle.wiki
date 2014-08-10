@@ -14,14 +14,14 @@ This will activate the development build systems specified in the *Dart.sublime-
 
 #### Running All Tests
 
-Using the command palette (<kbd>Ctrl+Shift+P</kbd>), select **Build: Dart - Test (All)**.
+Using the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>), select **Build: Dart: Test (All)**.
 
 #### Running the Tests in the Current File
 
 - Activate the corresponding file in Sublime Text.
-- Using the command palette, select **Build: Dart - Test (This File Only)**.
+- Using the command palette, select **Build: Dart: Test (This File Only)**.
 
-In this case, you can run this task either from a *test_*.py file* or a Python file that has a corresponding *test_\*.py* file under *tests*.
+In this case, you can run this task either from a *test_\*.py* file or a Python file that has a corresponding *test_\*.py* file under *tests*.
 
 
 ### Related Key Bindings
