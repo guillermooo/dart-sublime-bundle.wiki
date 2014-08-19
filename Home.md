@@ -16,6 +16,7 @@ you.
 ##### Dart SDK tools
 ##### [Using the Build System](Build System)
 ##### [Using `pub`](Using Pub)
+##### [Using `dartfmt`](Using dartfmt)
 
 ##### Configuration
 ##### [Understanding Sublime Text Settings](About Settings)
