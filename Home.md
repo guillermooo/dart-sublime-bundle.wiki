@@ -18,6 +18,13 @@ you.
 ##### [Using `pub`](Using Pub)
 ##### [Using `dartfmt`](Using dartfmt)
 
+##### Polymer Tools
+
+Optional features that will only be available if your project declares a
+dependency to the polymer package.
+
+##### [Using Polymer Tools](Using Polymer Tools)
+
 ##### Configuration
 ##### [Understanding Sublime Text Settings](About Settings)
 
