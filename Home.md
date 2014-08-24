@@ -10,11 +10,15 @@ you.
 
 ##### General
 ##### [Enabling Error Checking](Linter)
-##### [Some Useful Key Bindings](Key Bindings)
+##### [Useful Key Bindings](Key Bindings)
 
 
 ##### Dart SDK Tools
-##### [Using the Build System](Build System)
+
+The Dart SDK includes many tools that you can run without leaving
+Sublime Text.
+
+##### [Using Predefined Build Tasks](Build System)
 ##### [Using `pub`](Using Pub)
 ##### [Using `dartfmt`](Using dartfmt)
 
@@ -39,6 +43,3 @@ If you want to help develop this package, read on. Contributions welcome!
 
 #### Specific
 ##### [Editing the Syntax Definition](Editing the Syntax Definition)
-
-
-[1]: http://news.dartlang.org/2013/02/using-dart-with-sublime-text.html

@@ -1,4 +1,4 @@
-## Using Built-In Build System Tasks
+## Using Predefined Build Tasks
 
 The Dart package for Sublime Text includes a few predefined build tasks for
 Dart projects. Let's see how to use them.
@@ -16,4 +16,11 @@ build task is run with <kbd>Ctrl</kbd>+<kbd>B</kbd> (<kbd>⌘</kbd>+<kbd>B</kbd>
 or <kbd>F7</kbd>.
 
 You can browse other build tasks using the command palette and searching for
-'Dart', or, more quickly, by pressing <kbd>Ctrl</kbd>+<kbd>.</kbd>,<kbd>Ctrl</kbd>+<kbd>.</kbd>.
+'Dart'.
+
+
+#### Related Key Bindings
+
+Key Sequence | Function
+------------ | --------------------------------------------------------------------
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> | Shows *Build: Dart: \** commands in the command palette.
