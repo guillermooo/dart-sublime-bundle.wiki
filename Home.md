@@ -13,7 +13,7 @@ you.
 ##### [Some Useful Key Bindings](Key Bindings)
 
 
-##### Dart SDK tools
+##### Dart SDK Tools
 ##### [Using the Build System](Build System)
 ##### [Using `pub`](Using Pub)
 ##### [Using `dartfmt`](Using dartfmt)
