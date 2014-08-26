@@ -23,4 +23,4 @@ You can browse other build tasks using the command palette and searching for
 
 Key Sequence | Function
 ------------ | --------------------------------------------------------------------
-<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> | Shows *Build: Dart: \** commands in the command palette.
+<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>.</kbd> | Shows *Build: Dart: \** commands in the command palette.
