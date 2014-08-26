@@ -6,7 +6,7 @@ To take full advantage of this package, follow these steps.
 
 ```json
 {
-	'dart_sdk_path': '/path/to/dart'
+	"dart_sdk_path": "/path/to/dart"
 }
 ```
 
