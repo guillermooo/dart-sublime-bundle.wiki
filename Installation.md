@@ -2,13 +2,15 @@ To take full advantage of this package, follow these steps.
 
 1. [Download and install the Dart SDK][sdk]
 2. Open *Packages/User/Preferences.sublime-settings* (see below)
-3. Set the `dart_sdk_path` setting to the path where the `dart` binary is located on your system.
+3. Set the `dart_sdk_path` setting to the path where the Dart SDK is located on your system.
 
 ```json
 {
-	"dart_sdk_path": "/path/to/dart"
+	"dart_sdk_path": "/path/to/dart-sdk"
 }
 ```
+
+Note: This is not the path to the `bin` folder within the Dart SDK, but the top-level path for the sdk.
 
 To open your user preferences, you can use the menus or the command palette:
 
