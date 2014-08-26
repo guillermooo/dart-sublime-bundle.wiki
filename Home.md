@@ -1,19 +1,17 @@
-## Manual
-
-### For Users
+## Manual – Users
 
 If you simply want to use this package to code in Dart, this section is for
 you.
 
-##### Getting Started
+#### Getting Started
 ##### [Installation](Installation)
 
-##### General
+#### General
 ##### [Enabling Error Checking](Linter)
 ##### [Useful Key Bindings](Key Bindings)
 
 
-##### Dart SDK Tools
+#### Dart SDK Tools
 
 The Dart SDK includes many tools that you can run without leaving
 Sublime Text.
@@ -22,17 +20,17 @@ Sublime Text.
 ##### [Using `pub`](Using Pub)
 ##### [Using `dartfmt`](Using dartfmt)
 
-##### Polymer Tools
+#### Polymer Tools
 
 Optional features that will only be available if your project declares a
 dependency to the polymer package.
 
 ##### [Using Polymer Tools](Using Polymer Tools)
 
-##### Configuration
+#### Configuration
 ##### [Understanding Sublime Text Settings](About Settings)
 
-### For Developers
+## Manual – Developers
 
 If you want to help develop this package, read on. Contributions welcome!
 
