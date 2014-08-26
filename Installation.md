@@ -1,10 +1,10 @@
 ## Getting Started
 
-To take full advantage of this package, follow these steps.
+To take full advantage of this package, follow these steps:
 
-1. [Download and install the Dart SDK][sdk]
+1. [Install the Dart SDK][sdk]
 2. Open *Packages/User/Preferences.sublime-settings* (see below)
-3. Set the `dart_sdk_path` setting to the path where the Dart SDK is located on your system.
+3. Set `dart_sdk_path` to the path where the Dart SDK is located on your system
 
 ```json
 {
