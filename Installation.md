@@ -40,7 +40,7 @@ Installing through [Package Control][1] is the recommended way:
 - Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>  or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>)
 - Type 'install'
 - Select **Package Control: Install Package**
-- Type 'Dart'
+- Type 'dart'
 - Select **Dart**
 
 You may need to restart Sublime Text before you can start using all the features in the
