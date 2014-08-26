@@ -12,7 +12,7 @@ To take full advantage of this package, follow these steps:
 }
 ```
 
-**Note:** This is **not** the path to the `bin/` directory within the Dart SDK, but the SDK's top-level directory.
+**Note:** This is **not** the path to the *bin* directory within the Dart SDK, but the SDK's top-level directory.
 
 ---
 
@@ -20,30 +20,30 @@ To open your user preferences (*Packages/User/Preferences.sublime-settings*), yo
 
 **Using Menus**
 
-Preferences → Settings – User
+Go to **Preferences → Settings – User**.
 
 **Using the Command Palette**
 
-Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Then select
-**Preference: Settings - User**.
+To open the command palette, press (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Then select
+**Preferences: Settings - User**.
 
 
 ## Dart Package Installation
 
-You can install this Dart package in two ways.
+You can install this package in two ways.
 
 
 ### Using Package Control
 
 Installing through [Package Control][1] is the recommended way:
 
-- Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>)
+- Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>  or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>)
 - Type 'install'
 - Select **Package Control: Install Package**
 - Type 'Dart'
-- Select 'Dart'
+- Select **Dart**
 
-You may need to restart ST3 before you can start using all the features in the
+You may need to restart Sublime Text before you can start using all the features in the
 Dart package.
 
 
@@ -53,7 +53,7 @@ Dart package.
 - Copy its content to a new *Dart* directory inside Sublime Text's *Packages* folder
 
 To quickly find your *Packages* folder, select **Preferences → Browse Packages**
-from the ST3 menu or use the command palette ('Browse Packages').
+from the Sublime Text menu or use the command palette (**Browse Packages** item).
 
 ---
 
