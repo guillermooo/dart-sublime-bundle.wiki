@@ -22,7 +22,7 @@ To open your user preferences (*Packages/User/Preferences.sublime-settings*), yo
 
 Preferences → Settings – User
 
-**Using the Command Palette **
+**Using the Command Palette**
 
 Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Then select
 **Preference: Settings - User**.
