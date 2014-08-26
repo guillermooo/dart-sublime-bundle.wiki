@@ -24,7 +24,7 @@ Go to **Preferences → Settings – User**.
 
 **Using the Command Palette**
 
-To open the command palette, press (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Then select
+To open the command palette, press (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>). Then select
 **Preferences: Settings - User**.
 
 
@@ -37,7 +37,7 @@ You can install this package in two ways.
 
 Installing through [Package Control][1] is the recommended way:
 
-- Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>  or <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>)
+- Open the command palette (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>  or <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>)
 - Type 'install'
 - Select **Package Control: Install Package**
 - Type 'dart'
