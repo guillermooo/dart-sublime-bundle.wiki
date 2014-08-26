@@ -18,11 +18,11 @@ To take full advantage of this package, follow these steps:
 
 To open your user preferences (*Packages/User/Preferences.sublime-settings*), you can use the menus or the command palette:
 
-**Using menus**
+**Using Menus**
 
 Preferences → Settings – User
 
-**Using the command palette **
+**Using the Command Palette **
 
 Open the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Then select
 **Preference: Settings - User**.
