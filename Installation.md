@@ -10,7 +10,7 @@ To take full advantage of this package, follow these steps.
 }
 ```
 
-Note: This is not the path to the `bin` folder within the Dart SDK, but the top-level path for the sdk.
+**Note:** This is **not** the path to the `bin/` directory within the Dart SDK, but the SDK's top-level directory.
 
 To open your user preferences, you can use the menus or the command palette:
 
