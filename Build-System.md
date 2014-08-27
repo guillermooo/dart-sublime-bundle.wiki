@@ -22,7 +22,7 @@ Key Sequence | Function
 #### Default Build Tasks
 
 File Type | Primary (<kbd>F7</kbd>) | Secondary (<kbd>Ctrl</kbd>+<kbd>F7</kbd>)
------------- | --------------------------------------------------------------------
+------------ | -------------------- | -----------------------------------------
 `pubspec.yaml` | `pub get` | Show multiple options.
 `.dart` | `dart2js` | Run command line app.
 
