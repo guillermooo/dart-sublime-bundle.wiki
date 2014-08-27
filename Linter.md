@@ -5,18 +5,17 @@
 The code linter is deactivated by default. To activate this feature you must
 set the `dart_linter_active` setting to `true`.
 
-Always edit your Dart settings in *Packages/User/Dart.sublime-settings*.
-
-To open this file, you can use the command palette (<kbd>Ctrl+Shift+P</kbd>), then
-select **Preferences: Dart Settings – User**.
-
-##### Example:
-
 ```json
 {
   "dart_linter_active" : true
 }
 ```
+
+Always edit your Dart package settings in *Packages/User/Preferences.sublime-settings*.
+
+To open this file, you can use the command palette (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>), then
+select **Preferences: Settings - User**.
+
 
 ### Configuration
 
@@ -34,13 +33,11 @@ Use the following settings:
 
 To customize gutter icons:
 
-`dart_linter_gutter_icon_error`
-`dart_linter_gutter_icon_warning`
-`dart_linter_gutter_icon_info`
+- `dart_linter_gutter_icon_error`
+- `dart_linter_gutter_icon_warning`
+- `dart_linter_gutter_icon_info`
 
-Paths to icons must start at the *Packages* directory.
-
-##### Example:
+**Note:** Paths to icons must start at the *Packages* directory.
 
 ```json
 {
