@@ -10,7 +10,7 @@ You should only ever edit the *Packages/User/Dart.sublime-settings* file to modi
 
 #### Global Settings
 
-Global settings are seen by all views in Sublime Text. They are located in *Packages/User/Preferences.sublime-settings*. Settings in this file apply to all views, regardless of their file type. Most of the settings you will want to edit to control different aspects of this packages will be found in this file.
+Global settings are seen by all views in Sublime Text. They are located in *Packages/User/Preferences.sublime-settings*. Settings in this file apply to all views, regardless of their file type. Most of the settings you will want to edit to control different aspects of this package will be found in this file.
 
 To quickly open your user global settings, open the command palette (<kbd>Ctrl+⇧+P</kbd>) and then select **Preferences: Dart Settings - User**. (This is a Sublime Text built-in command.) You can edit this file freely.
 
