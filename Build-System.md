@@ -6,10 +6,18 @@ Dart projects. Let's see how to use them.
 
 ### Smart Build System
 
-**This feature is under development**
+**This feature is under development. Please report any issues you may experience.**
 
 The Dart package for Sublime Text can detect the current file type and start
 the most suitable build task automatically.
+
+Before you can use the smart build system, you need to define the following
+settings:
+
+- `dart_dartium_path`
+- `dart_user_browsers`
+
+See the [Settings](Settings) section for more information.
 
 #### Key Bindings
 
