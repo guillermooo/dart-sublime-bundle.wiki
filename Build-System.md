@@ -6,10 +6,18 @@ Dart projects. Let's see how to use them.
 
 ### Smart Build System
 
-**This feature is under development**
+**This feature is under development. Please report any issues you may experience.**
 
-The Dart package for Sublime Text can detect the current file type and *build*
-the file.
+The Dart package for Sublime Text can detect the current file type and start
+the most suitable build task automatically.
+
+Before you can use the smart build system, you need to define the following
+settings:
+
+- `dart_dartium_path`
+- `dart_user_browsers`
+
+See the [Settings](Settings) section for more information.
 
 #### Key Bindings
 
@@ -18,11 +26,24 @@ Key Sequence | Function
 <kbd>F7</kbd> | Runs the *primary* action for the file type.
 <kbd>Ctrl</kbd>+<kbd>F7</kbd> | Runs the *secondary* action for the file type.
 
-**Notes:** <kbd>F7</kbd> will do additional work in some situations. If the
-active file in Sublime Text is under the *web* directory of a Dart project,
-the project will be served via `pub serve` and Dartium will be started (if
-present on the system). If the active file is under the *bin* directory, it
-will be run as a script.
+##### Primary
+
+If the active file in Sublime Text is under the *web* directory of a Dart
+project, the project will be served via `pub serve` and Dartium will be started (if
+present on the system).
+
+If the active file is under the *bin* directory, it will be run as a script.
+
+
+##### Secondary
+
+If the active file in Sublime Text is under the *web* directory of a Dart
+project, the project will be served via `pub serve` and a user-defined default
+browser will be started (if defined in the User settings).
+
+To change the default user-defined browser, you can edit the User settings
+file manually or the **Dart: Set Default User Browser** command available from
+the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>).
 
 
 #### Default Build Tasks
