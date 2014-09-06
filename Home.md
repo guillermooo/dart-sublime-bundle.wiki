@@ -29,6 +29,7 @@ dependency to the polymer package.
 
 #### Configuration
 ##### [Understanding Sublime Text Settings](About Settings)
+##### [Main Settings](Settings)
 
 ## Manual – Developers
 
