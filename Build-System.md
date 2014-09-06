@@ -19,6 +19,7 @@ settings:
 
 See the [Settings](Settings) section for more information.
 
+
 #### Key Bindings
 
 Key Sequence | Function
@@ -26,11 +27,12 @@ Key Sequence | Function
 <kbd>F7</kbd> | Runs the *primary* action for the file type.
 <kbd>Ctrl</kbd>+<kbd>F7</kbd> | Runs the *secondary* action for the file type.
 
+
 ##### Primary
 
 If the active file in Sublime Text is under the *web* directory of a Dart
-project, the project will be served via `pub serve` and Dartium will be started (if
-present on the system).
+project, the project will be served as Dart code via `pub serve` and Dartium
+will be started (if present on the system).
 
 If the active file is under the *bin* directory, it will be run as a script.
 
@@ -42,8 +44,8 @@ project, the project will be served via `pub serve` and a user-defined default
 browser will be started (if defined in the User settings).
 
 To change the default user-defined browser, you can edit the User settings
-file manually or the **Dart: Set Default User Browser** command available from
-the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>).
+file manually or use the **Dart: Set Default User Browser** command available
+from the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>).
 
 
 #### Default Build Tasks
