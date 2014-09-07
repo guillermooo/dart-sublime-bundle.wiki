@@ -53,7 +53,8 @@ from the command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>).
 
 If the active file is under the *bin* directory, it will be run as a script
 through the Observatory. Once the Observatory is running, you'll be able to
-open it by pressing <kbd>F5</kbd>.
+open it by pressing <kbd>F5</kbd> (or via the command palette, selecting
+**Dart: Show Observatory (Server Apps)**).
 
 If the active file is *pubspec.yaml*, multiple options are shown.
 
