@@ -4,7 +4,7 @@ If you simply want to use this package to code in Dart, this section is for
 you.
 
 #### Getting Started
-##### [Installation](Installation)
+##### [Installation and Configuration](Installation)
 
 #### General
 ##### [Enabling Error Checking](Linter)
