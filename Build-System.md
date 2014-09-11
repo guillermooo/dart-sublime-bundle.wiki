@@ -38,6 +38,9 @@ will be started (if present on the system).
 
 If the active file is under the *bin* directory, it will be run as a script.
 
+If the active file is under the *example* directory, it will be run either as
+as a web app or as a script.
+
 If the active file is *pubspec.yaml*, `pub get` is run. 
 
 
@@ -56,7 +59,10 @@ through the Observatory. Once the Observatory is running, you'll be able to
 open it by pressing <kbd>F5</kbd> (or via the command palette, selecting
 **Dart: Show Observatory (Server Apps)**).
 
-If the active file is *pubspec.yaml*, multiple options are shown.
+If the active file is under the *example* directory, it will be run either as
+as a web app or as a script.
+
+If the active file is *pubspec.yaml*, multiple options will be shown.
 
 
 ---
@@ -64,17 +70,20 @@ If the active file is *pubspec.yaml*, multiple options are shown.
 
 ### Regular Build System
 
+Regular build system tasks work through the built-in build system facilities
+in Sublime Text. Because of the way these facilities work, you will need to
+set your `$PATH` environment variable to point to the Dart SDK's *bin*
+directory before using the regular build system.
+
 You can manually change the current build system in the main menu:
 **Tools → Build System**. If you select **Dart**, a few build tasks will
 become available.
 
 #### Using Build Tasks
 
-The default build task will run `dartjs` on the active file. The default
-build task is run with <kbd>Ctrl</kbd>+<kbd>B</kbd> (<kbd>⌘</kbd>+<kbd>B</kbd>).
-
-You can browse other build tasks using the command palette and searching for
-'Dart'.
+There is no default build task when using the regular build system for Dart.
+You can find all available tasks using the command palette and searching for
+'Build: Dart: '.
 
 
 ### Related Key Bindings
