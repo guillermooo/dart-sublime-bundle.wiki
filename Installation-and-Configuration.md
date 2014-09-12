@@ -3,7 +3,7 @@
 To take full advantage of this package, follow these steps:
 
 1. [Install the Dart SDK][sdk]
-2. In Sublime Text, open your user preferences (`Packages/User/Preferences.sublime-settings`) (see below)
+2. In Sublime Text, open the user Dart settings (*Packages/User/Dart - Plugin Settings.sublime-settings*) (see below)
 3. Set `dart_sdk_path` to the path where the Dart SDK is located on your system
 
 ```json
@@ -16,16 +16,16 @@ To take full advantage of this package, follow these steps:
 
 ---
 
-To open your user preferences (*Packages/User/Preferences.sublime-settings*), you can use the menus or the command palette:
+To open your user Dart settings file (*Packages/User/Preferences.sublime-settings*), you can use the menus or the command palette:
 
 **Using Menus**
 
-Go to **Preferences → Settings – User**.
+Go to **Preferences → Dart → Settings – User**.
 
 **Using the Command Palette**
 
-To open the command palette, press (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>). Then select
-**Preferences: Settings - User**.
+Bring up the command palette (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> or <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>) and then select
+**Preferences: Dart Settings - User**.
 
 
 ## Dart Package Installation

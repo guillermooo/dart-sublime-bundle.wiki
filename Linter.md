@@ -11,7 +11,7 @@ set the `dart_linter_active` setting to `true`.
 }
 ```
 
-Always edit your Dart package settings in *Packages/User/Preferences.sublime-settings*.
+Always edit your Dart package settings in *Packages/User/Dart - Plugin Settings.sublime-settings*.
 
 To open this file, you can use the command palette (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>), then
 select **Preferences: Settings - User**.
