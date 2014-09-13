@@ -10,8 +10,8 @@ Path to the Dart SDK top directory (**not** the *bin* directory within).
 
 *`dart_dartium_path`*
 
-Path to the directory containing Dartium. In OSX, it's the directory
-containing the Chromium.app folder.
+Path to the directory containing Dartium. In OSX, it's the full path to the
+*Chromium.app* folder.
 
     "dart_dartium_path": "C:\\Dart\chromium" // Windows
 
