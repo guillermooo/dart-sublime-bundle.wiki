@@ -25,4 +25,3 @@ points to the default user browser and its value must be a key in the dictionary
         "internet explorer": "C:\\Program Files\\Internet Explorer\\iexplore.exe",
         "chrome": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
         "default": "chrome"
-    },
