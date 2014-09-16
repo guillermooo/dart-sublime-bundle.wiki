@@ -4,7 +4,7 @@ In your Dart User preferences:
 
     "dart_enable_experimental_editor_features": true
 
-Install the Dart analysis server:
+Install the Dart analysis server (example is in OSX):
 
     wget https://dl.dropboxusercontent.com/u/137027/analysis_server.dart
     mkdir ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/Dart/Support/analyzer
