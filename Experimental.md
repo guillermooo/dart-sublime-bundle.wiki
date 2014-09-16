@@ -22,7 +22,7 @@ The analysis server integration has only been tested with very small
 projects. In fact, I tried it with the Chrome Dev Editor project and it didn't
 work.
 
-It appears to be a bug in ST (unconfirmed) whereby a view won't report it's
+There appears to be a bug in ST (unconfirmed) whereby a view won't report it's
 dirty. This will cause the analyzer to not update error data for unsaved
 edits to buffers.
 
