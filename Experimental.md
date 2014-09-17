@@ -8,11 +8,7 @@ If you want to run experimental features, follow these steps:
 
     "dart_linter_active": false
 
-**Install the Dart analysis server (example is in OSX):**
-
-    wget https://dl.dropboxusercontent.com/u/137027/analysis_server.dart
-    mkdir ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/Dart/Support/analyzer
-    cp analysis_server.dart ~/Library/Application\ Support/Sublime\ Text\ 3/Packages/Dart/Support/analyzer
+** Install the dev version of the Dart SDK (1.7.0 or above).**
 
 **Restart Sublime Text.**
 
