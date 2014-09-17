@@ -8,7 +8,7 @@ If you want to run experimental features, follow these steps:
 
     "dart_linter_active": false
 
-** Install the dev version of the Dart SDK (1.7.0 or above).**
+**Install the dev version of the Dart SDK (1.7.0 or above).**
 
 **Restart Sublime Text.**
 
