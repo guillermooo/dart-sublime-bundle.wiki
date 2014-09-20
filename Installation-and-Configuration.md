@@ -38,7 +38,7 @@ you can use the menus or the command palette:
 
 **Using Menus**
 
-Go to **Preferences → Dart → Settings – User**.
+Go to **Preferences → Package Settings → Dart → Settings – User**.
 
 **Using the Command Palette**
 
