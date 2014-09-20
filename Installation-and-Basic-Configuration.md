@@ -34,7 +34,7 @@ but the SDK's top-level directory.
 
 To open your user Dart settings file conveniently
 (*Packages/User/Dart - Plugin Settings.sublime-settings*),
-you can use the menus or the command palette:
+you can use the menus or the command palette.
 
 **Using Menus**
 
@@ -46,7 +46,7 @@ Open the command palette (see top),
 then select **Preferences: Dart Settings - User**.
 
 
-## Dart Package Installation
+## Installation
 
 You can install this package
 in two ways.
