@@ -1,15 +1,5 @@
 ## Getting Started
 
-### Handy Sublime Text Shortcuts
-
-Operating System   | Action | Keyboard Shortcut
------------------- | ------------- | ------
-Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
-OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
-Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
-
----
-
 To take full advantage of this package,
 follow these steps:
 
@@ -42,7 +32,13 @@ Go to **Preferences → Package Settings → Dart → Settings – User**.
 
 **Using the Command Palette**
 
-Open the command palette (see top),
+Operating System   | Action | Keyboard Shortcut
+------------------ | ------------- | ------
+Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
+Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+
+Open the command palette,
 then select **Preferences: Dart Settings - User**.
 
 
@@ -57,7 +53,7 @@ in two ways.
 Installing through [Package Control][1]
 is the recommended way:
 
-- Open the command palette (see top)
+- Open the command palette (see *Using the Command Palette* above)
 - Type 'install'
 - Select **Package Control: Install Package**
 - Type 'dart'
