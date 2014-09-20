@@ -26,11 +26,11 @@ To open your user Dart settings file conveniently
 (*Packages/User/Dart - Plugin Settings.sublime-settings*),
 you can use the menus or the command palette.
 
-**Using Menus**
+### Using Menus
 
 Go to **Preferences → Package Settings → Dart → Settings – User**.
 
-**Using the Command Palette**
+### Using the Command Palette
 
 Operating System   | Action | Keyboard Shortcut
 ------------------ | ------------- | ------
