@@ -7,6 +7,28 @@ follow these steps:
 2. In Sublime Text,
    open your Dart settings file
    (see further below for instructions)
+
+To open your user Dart settings file conveniently
+(*Packages/User/Dart - Plugin Settings.sublime-settings*),
+you can use the menus or the command palette.
+
+
+#### Using Menus
+
+Go to **Preferences → Package Settings → Dart → Settings – User**.
+
+
+#### Using the Command Palette
+
+Operating System   | Action | Keyboard Shortcut
+------------------ | ------------- | ------
+Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
+Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+
+Open the command palette,
+then select **Preferences: Dart Settings - User**.
+
 3. Set `dart_sdk_path` to the path
    where the Dart SDK is located on your system
 
@@ -20,27 +42,6 @@ follow these steps:
 within the Dart SDK,
 but the SDK's top-level directory.
 
----
-
-To open your user Dart settings file conveniently
-(*Packages/User/Dart - Plugin Settings.sublime-settings*),
-you can use the menus or the command palette.
-
-### Using Menus
-
-Go to **Preferences → Package Settings → Dart → Settings – User**.
-
-### Using the Command Palette
-
-Operating System   | Action | Keyboard Shortcut
------------------- | ------------- | ------
-Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
-OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
-Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
-
-Open the command palette,
-then select **Preferences: Dart Settings - User**.
-
 
 ## Installation
 
@@ -48,7 +49,7 @@ You can install this package
 in two ways.
 
 
-### Using Package Control
+#### Using Package Control
 
 Installing through [Package Control][1]
 is the recommended way:
@@ -64,7 +65,7 @@ before you can start using all the features
 in the Dart package.
 
 
-### Manually
+#### Manually
 
 - Clone this repository
 - Copy its content to a new *Dart* directory
