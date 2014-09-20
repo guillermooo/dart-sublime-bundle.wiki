@@ -29,15 +29,15 @@ follow these steps:
 3. Set `dart_sdk_path` to the path
    where the Dart SDK is located on your system
 
-```json
-{
-	"dart_sdk_path": "/path/to/dart-sdk"
-}
-```
+	```json
+	{
+		"dart_sdk_path": "/path/to/dart-sdk"
+	}
+	```
 
-**Note:** This is **not** the path to the *bin* directory
-within the Dart SDK,
-but the SDK's top-level directory.
+	**Note:** This is **not** the path to the *bin* directory
+	within the Dart SDK,
+	but the SDK's top-level directory.
 
 
 ## Installation
