@@ -8,26 +8,26 @@ follow these steps:
    open your Dart settings file
    (see further below for instructions)
 
-To open your user Dart settings file conveniently
-(*Packages/User/Dart - Plugin Settings.sublime-settings*),
-you can use the menus or the command palette.
+	To open your user Dart settings file conveniently
+	(*Packages/User/Dart - Plugin Settings.sublime-settings*),
+	you can use the menus or the command palette.
 
 
-#### Using Menus
+	##### Using Menus
 
-Go to **Preferences → Package Settings → Dart → Settings – User**.
+	Go to **Preferences → Package Settings → Dart → Settings – User**.
 
 
-#### Using the Command Palette
+	##### Using the Command Palette
 
-Operating System   | Action | Keyboard Shortcut
------------------- | ------------- | ------
-Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
-OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
-Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+	Operating System   | Action | Keyboard Shortcut
+	------------------ | ------------- | ------
+	Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+	OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
+	Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
 
-Open the command palette,
-then select **Preferences: Dart Settings - User**.
+	Open the command palette,
+	then select **Preferences: Dart Settings - User**.
 
 3. Set `dart_sdk_path` to the path
    where the Dart SDK is located on your system
