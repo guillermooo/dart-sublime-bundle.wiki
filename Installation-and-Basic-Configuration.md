@@ -6,17 +6,14 @@ follow these steps:
 1. [Install the Dart SDK][sdk]
 2. In Sublime Text,
    open your Dart settings file
-   (see further below for instructions)
 
 	To open your user Dart settings file conveniently
 	(*Packages/User/Dart - Plugin Settings.sublime-settings*),
 	you can use the menus or the command palette.
 
-
 	##### Using Menus
 
 	Go to **Preferences → Package Settings → Dart → Settings – User**.
-
 
 	##### Using the Command Palette
 
@@ -75,11 +72,6 @@ To quickly find your *Packages* folder,
 select **Preferences → Browse Packages**
 from the Sublime Text menu
 or use the command palette (**Browse Packages** item).
-
----
-
-Looking for an IDE experience? Try [Dart Editor][2], the
-[Dart plugin for Eclipse][3], or the [Dart plugin for IntelliJ/WebStorm][4].
 
 
 [1]: http://wbond.net/sublime_packages/package_control
