@@ -23,7 +23,7 @@ Sublime Text.
 #### Polymer Tools
 
 Optional features that will only be available if your project declares a
-dependency to the polymer package.
+dependency on the polymer package.
 
 ##### [Using Polymer Tools](Using Polymer Tools)
 
