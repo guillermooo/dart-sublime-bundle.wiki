@@ -2,8 +2,9 @@
 
 ### Getting Started
 
-The code linter is deactivated by default. To activate this feature you must
-set the `dart_linter_active` setting to `true`.
+The code linter is deactivated by default.
+To activate this feature
+you must set the `dart_linter_active` setting to `true`.
 
 ```json
 {
@@ -11,16 +12,22 @@ set the `dart_linter_active` setting to `true`.
 }
 ```
 
-Always edit your Dart package settings in *Packages/User/Dart - Plugin Settings.sublime-settings*.
+Always edit your Dart package settings
+in *Packages/User/Dart - Plugin Settings.sublime-settings*.
 
-To open this file, you can use the command palette (<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>), then
-select **Preferences: Settings - User**.
+To open this file,
+you can use the command palette
+(<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>),
+then select **Preferences: Settings - User**.
 
 
 ### Configuration
 
-The linter will run when Dart scripts are loaded or saved. You can change this
-behavior through the `dart_linter_on_load` and `dart_linter_on_save` settings.
+The linter will run when Dart scripts
+are loaded or saved.
+You can change this behavior
+through the `dart_linter_on_load`
+and `dart_linter_on_save` settings.
 
 
 ### Customizing Highlight Colors
@@ -37,7 +44,8 @@ To customize gutter icons:
 - `dart_linter_gutter_icon_warning`
 - `dart_linter_gutter_icon_info`
 
-**Note:** Paths to icons must start at the *Packages* directory.
+**Note:** Paths to icons must start
+at the *Packages* directory.
 
 ```json
 {
@@ -47,8 +55,9 @@ To customize gutter icons:
 
 ### Linter Popup Configuration
 
-Use `dart_linter_show_popup_level` setting to control when the pop up should
-show. Valid values are:
+Use `dart_linter_show_popup_level` setting
+to control when the pop up should show.
+Valid values are:
 
 - `ERROR`
 - `WARNING`
