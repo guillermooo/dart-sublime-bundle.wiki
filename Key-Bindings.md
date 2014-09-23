@@ -6,7 +6,10 @@ You can check all available key bindings in *Packages/Dart/Support/Default.subli
 Key Sequence | Function
 ------------ | --------------------------------------------------------------------
 <kbd>Ctrl</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>.</kbd> | Shows *Dart: \** commands in the command palette.
-<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>.</kbd> | Shows *Dart: Build: \** commands in the command palette.
+<kbd>Ctrl</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>o</kbd> | Opens hidden output panel
+<kbd>F7</kbd> | Runs primary action on file (in pub package)
+<kbd>Ctrl+F7</kbd> | Runs secondary action on file (in pub package)
+<kbd>Ctrl</kbd>+<kbd>Keypad0</kbd> | Stops any running processes
 
 
 ### Error Navigation
