@@ -21,7 +21,7 @@ See the [Keyboard Shortcuts](Shortcuts) topic
 for more information.
 
 
-#### Package Settings
+#### Plugin Settings
 
 These settings are located in *Packages/User/Dart - Plugin Settings.sublime-settings*.
 Edit this file to change this plugin's settings.
