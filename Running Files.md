@@ -28,6 +28,25 @@ Key Sequence | Function
 <kbd>Ctrl</kbd>+<kbd>F7</kbd> | Runs the *secondary* action for the file type.
 
 
+##### General Notes
+
+Whenever you use the keyboard shortcuts mentioned above
+(or their equivalent command palette items),
+Smart Run will remember the file name of the active file.
+Subsequently, it will keep running the same file
+regardless of the active file in Sublime Text.
+
+To update the file name remembered by Smart Run
+with the active file in Sublime Text,
+use these keyboard shortcuts
+(or their equivalent items in the command palette).
+
+Key Sequence | Function
+------------ | --------------------------------------------------------------------
+<kbd>Shift+F7</kbd> | Runs the *primary* action on the active file.
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F7</kbd> | Runs the *secondary* action on the active file.
+
+
 ##### Primary Action
 
 If the active file in Sublime Text
