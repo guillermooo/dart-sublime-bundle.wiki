@@ -10,13 +10,17 @@ You can install this package in two ways.
 
 #### Package Control (recommended)
 
-[Package Control][1] is the recommended
-way to install the Dart plugin for Sublime.
-
-Once you have Package Control installed, follow
+Once you have [Package Control][1] installed, follow
 these instructions:
 
-- Open the command palette (Shift-Cmd-P on a Mac)
+- Open the command palette (see next table)
+
+  Operating System   | Action | Keyboard Shortcut
+  ------------------ | ------------- | ------
+  Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+  OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
+  Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+
 - Type 'install'
 - Select **Package Control: Install Package**
 - Type 'dart'
@@ -28,14 +32,17 @@ in the Dart package.
 
 #### Manually
 
-- Clone the source repository from https://github.com/dart-lang/dart-sublime-bundle
+- Clone the source repository from
+  https://github.com/dart-lang/dart-sublime-bundle
 - Copy its content to a new directory named `Dart`
   inside Sublime Text's `Packages` folder.
 
-To quickly find your *Packages* folder,
-select **Preferences → Browse Packages**
-from the Sublime Text menu
-or use the command palette (**Browse Packages** item).
+You can access the *Packages* folder
+from the Sublime Text main menu:
+**Preferences → Browse Packages**.
+Alternatively, you can open the command palette
+(see table above)
+and select the **Browse Packages** item.
 
 ## Configuring
 
