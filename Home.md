@@ -40,6 +40,8 @@ dependency on the polymer package.
 ##### [Understanding Sublime Text Settings](About Settings)
 ##### [Main Settings](Settings)
 
+--
+
 
 ## Manual – Developers
 
