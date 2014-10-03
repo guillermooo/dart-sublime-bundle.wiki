@@ -12,7 +12,7 @@ you.
 #### General
 
 ##### [Enabling Error Checking](Linter)
-##### [Useful Key Bindings](Key Bindings)
+##### [Useful Keyboard Shortcuts](Shortcuts)
 
 
 #### Dart SDK Tools
