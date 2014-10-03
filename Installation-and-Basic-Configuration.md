@@ -15,11 +15,13 @@ these instructions:
 
 - Open the command palette (see next table)
 
+
   Operating System   | Action | Keyboard Shortcut
   ------------------ | ------------- | ------
   Linux   | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
   OS X    | Open Command Palette | <kbd>⌘</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd> 
   Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
+
 
 - Type 'install'
 - Select **Package Control: Install Package**
