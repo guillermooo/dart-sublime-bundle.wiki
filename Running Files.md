@@ -43,7 +43,7 @@ use these keyboard shortcuts
 
 Key Sequence | Function
 ------------ | --------------------------------------------------------------------
-<kbd>Shift+F7</kbd> | Runs the *primary* action on the active file.
+<kbd>Shift</kbd>+<kbd>F7</kbd> | Runs the *primary* action on the active file.
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F7</kbd> | Runs the *secondary* action on the active file.
 
 
