@@ -1,8 +1,8 @@
 You can run Dart files
 without leaving Sublime Text.
 
-The Dart plugin for Sublime Text requires
-that you follow the [pub package layout][pub] conventions.
+**The Dart plugin for Sublime Text requires
+that you follow the [pub package layout][pub] conventions.**
 
 
 ### Smart Run
@@ -50,7 +50,7 @@ Key Sequence | Function
 ##### Primary Action
 
 If the active file in Sublime Text
-is under the *web* directory of a pub package,
+is under the *web* directory,
 the project will be served as Dart code via `pub serve`
 and Dartium will be started (if present on the system).
 
@@ -67,8 +67,8 @@ If the active file is *pubspec.yaml*,
 
 ##### Secondary Action
 
-If the active file in Sublime Text is under the *web* directory
-of a pub package, the project will be served via `pub serve`
+If the active file in Sublime Text is under the *web* directory,
+the project will be served via `pub serve`
 and a user-defined default browser
 will be started (if defined in the User settings).
 
