@@ -16,7 +16,7 @@ with a *.dart* extension.
  bring up the command palette
  and then select **Preferences: Dart Settings - File Type (User)**.
  Alternatively, you can select **Preferences | Package Settings | Dart** in the menu.
- 
+
 See the [Keyboard Shortcuts](Shortcuts) topic
 for more information.
 
@@ -24,14 +24,14 @@ for more information.
 #### Package Settings
 
 These settings are located in *Packages/User/Dart - Plugin Settings.sublime-settings*.
-Edit this file to change this package's settings.
+Edit this file to change this plugin's settings.
 
-To open the package settings file,
+To open the plugin settings file,
 bring up the command palette
 and then select **Preferences: Dart Settings - User**.
 
-As a counterpart to the user's package settings just mentioned,
-there's a default package settings file
+As a counterpart to the user's plugin settings just mentioned,
+there's a default plugin settings file
 (command palette,  then **Preferences: Dart Settings - Default**).
 **Never edit this file**
 —it can be overwritten without notice.
