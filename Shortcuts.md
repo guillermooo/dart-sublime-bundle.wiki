@@ -1,6 +1,7 @@
 Use these key bindings to work more efficiently.
 This list is not comprehensive.
 
+
 ### Some Sublime Text Default Shortcuts
 
 We mention these often in the documentation,
@@ -11,6 +12,7 @@ Key Sequence | OS | Function
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | Linux | Open command palette
 <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | OSX | Open command palette
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | Windows | Open command palette
+
 
 ### Dart Plugin
 
@@ -41,6 +43,13 @@ Key Sequence | OS | Function
 \* The file name will be remembered and reused next time.
 
 \*\* Updates the remembered file name and runs the active file.
+
+
+#### Building Files
+
+Key Sequence | OS | Function
+------------ | ---- | --------------------------------------------------------------------
+<kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>.</kbd>, <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>.</kbd> | All | Shows *Build: Dart: \** commands in the command palette.
 
 
 ### Error Navigation
