@@ -21,7 +21,7 @@ The Dart SDK includes many tools that you can run without leaving
 Sublime Text.
 
 ##### [Running Files](Running Files)
-##### [Using Predefined Build Tasks](Build System)
+##### [Using Predefined Build Tasks](System)
 ##### [Using `pub`](Using Pub)
 ##### [Using `dartfmt`](Using dartfmt)
 

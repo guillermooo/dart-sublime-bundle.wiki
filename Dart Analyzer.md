@@ -28,7 +28,7 @@ through the `dart_linter_on_load`
 and `dart_linter_on_save` settings.
 
 
-### Customizing Highlight Colors
+<!-- ### Customizing Highlight Colors
 
 Use the following settings:
 
@@ -50,7 +50,7 @@ at the *Packages* directory.
   "dart_linter_gutter_icon_error" : "Packages/Users/Icons/error.png"
 }
 ```
-
+ -->
 ### Linter Popup Configuration
 
 Use `dart_linter_show_popup_level` setting
