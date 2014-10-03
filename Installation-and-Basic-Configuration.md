@@ -30,7 +30,7 @@ these instructions:
 
 You may need to restart Sublime Text
 before you can start using all the features
-in the Dart package.
+in the Dart plugin.
 
 #### Manually
 

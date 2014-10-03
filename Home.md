@@ -11,7 +11,7 @@ you.
 
 #### General
 
-##### [Enabling Error Checking](Linter)
+##### [Enabling Error Checking](Dart Analyzer)
 ##### [Useful Keyboard Shortcuts](Shortcuts)
 
 
@@ -20,6 +20,7 @@ you.
 The Dart SDK includes many tools that you can run without leaving
 Sublime Text.
 
+##### [Running Files](Running Files)
 ##### [Using Predefined Build Tasks](Build System)
 ##### [Using `pub`](Using Pub)
 ##### [Using `dartfmt`](Using dartfmt)

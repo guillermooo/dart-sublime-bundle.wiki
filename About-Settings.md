@@ -1,6 +1,6 @@
 This topic explains the basics about Sublime Text settings
 so you can use settings effectively
-with the Dart package for Sublime Text.
+with the Dart plugin for Sublime Text.
 
 #### Dart Syntax-Specific Settings
 

@@ -12,7 +12,7 @@ you must set the `dart_linter_active` setting to `true`.
 }
 ```
 
-Always edit your Dart package settings
+Always edit your Dart plugin settings
 in *Packages/User/Dart - Plugin Settings.sublime-settings*.
 
 To open this file,

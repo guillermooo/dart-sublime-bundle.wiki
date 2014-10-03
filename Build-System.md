@@ -1,6 +1,6 @@
 ## Using Predefined Build Tasks
 
-The Dart package for Sublime Text includes predefined build tasks for
+The Dart plugin for Sublime Text includes predefined build tasks for
 Dart projects.
 
 
@@ -8,9 +8,9 @@ Dart projects.
 
 **This feature is under development. Please report any issues you may experience.
 The documentation in this section may be inaccurate for your version of the
-Dart package for Sublime Text.**
+Dart plugin for Sublime Text.**
 
-The Dart package for Sublime Text can detect the current file type and start
+The Dart plugin for Sublime Text can detect the current file type and start
 the most suitable build task automatically.
 
 Before you can use the smart build system, you need to define the following
