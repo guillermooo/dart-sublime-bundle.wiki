@@ -2,7 +2,7 @@ You can run Dart files
 without leaving Sublime Text.
 
 **The Dart plugin for Sublime Text requires
-that you follow the [pub package layout][pub] conventions.**
+your project to follow the [pub package layout][pub] conventions.**
 
 
 ### Smart Run
