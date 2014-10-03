@@ -9,7 +9,7 @@ and they are generally useful.
 Key Sequence | OS | Function
 ------------ | ----| --------------------------------------------------------------------
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | Linux | Open command palette
-<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | OSX | Open command palette
+<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | OSX | Open command palette
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> | Windows | Open command palette
 
 ### Dart Plugin
@@ -28,6 +28,8 @@ Key Sequence | OS | Function
 
 #### Running Files
 
+Key Sequence | OS | Function
+------------ | ----| --------------------------------------------------------------------
 <kbd>F7</kbd> | All | Run primary action on file\*
 <kbd>Shift+F7</kbd> | All | Run primary action on active file\*\*
 <kbd>Ctrl+F7</kbd> | All | Run secondary action on file\*
@@ -35,6 +37,7 @@ Key Sequence | OS | Function
 <kbd>Ctrl</kbd>+<kbd>Keypad0</kbd> | All | Stop any running processes
 
 \* The file name will be remembered and reused next time.
+
 \*\* Updates the remembered file name and runs the active file.
 
 
