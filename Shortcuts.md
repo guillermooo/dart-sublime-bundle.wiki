@@ -16,6 +16,8 @@ Key Sequence | OS | Function
 
 Shortcuts defined
 by the Dart plugin for Sublime Text.
+Some of them have equivalent items
+in the command palette.
 
 
 #### General
