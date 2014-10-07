@@ -1,3 +1,8 @@
+## Important
+
+**The Sublime Text Dart plugin collects anonymous usage data by default. If you
+want to opt out, please see the [settings topic](Settings).**
+
 ## Manual – Users
 
 If you simply want to use this package to code in Dart, this section is for

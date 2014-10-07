@@ -30,3 +30,9 @@ a key in the dictionary.
         "internet explorer": "C:\\Program Files\\Internet Explorer\\iexplore.exe",
         "chrome": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
         "default": "chrome"
+
+
+*`dart_enable_telemetry`*
+
+Determines whether anonymous usage data is sent to remote servers. Defaults
+to `true`.
