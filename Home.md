@@ -1,4 +1,4 @@
-## Important
+## You Need to Know This
 
 **The Sublime Text Dart plugin collects anonymous usage data by default. If you
 want to opt out, please see the [settings topic](Settings).**
