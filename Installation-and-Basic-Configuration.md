@@ -35,7 +35,7 @@ in the Dart plugin.
 #### Manually
 
 - Clone the source repository from
-  https://github.com/dart-lang/dart-sublime-bundle
+  https://github.com/guillermooo/dart-sublime-bundle
 - Copy its content to a new directory named `Dart`
   inside Sublime Text's `Packages` folder.
 
