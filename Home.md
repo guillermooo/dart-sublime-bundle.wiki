@@ -38,14 +38,19 @@ Sublime Text.
 Optional features that will only be available if your project declares a
 dependency on the polymer package.
 
-
 ##### [Using Polymer Tools](Using Polymer Tools)
+
+
+#### Other Tools
+
+##### [Stagehand](Stagehand)
 
 
 #### Configuration
 
 ##### [Understanding Sublime Text Settings](About Settings)
 ##### [Main Settings](Settings)
+##### [Miscelaneous](Miscelaneous)
 
 
 ---
