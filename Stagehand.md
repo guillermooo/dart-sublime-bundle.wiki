@@ -13,7 +13,7 @@ In (3), you can navigate the file system
 with <kbd>Tab</kbd>.
 The shell-like interface supports
 common shell key shortcuts such as <kbd>Ctrl</kbd>+<kbd>a</kbd>,
-<kbd>Ctrl</kbd>+e, <kbd>Ctrl</kbd>+<kbd>k</kbd>, etc.
+<kbd>Ctrl</kbd>+<kbd>e</kbd>, <kbd>Ctrl</kbd>+<kbd>k</kbd>, etc.
 
 [stagehand]: http://stagehand.pub/
 [pub-conventions]: https://www.dartlang.org/tools/pub/package-layout.html
