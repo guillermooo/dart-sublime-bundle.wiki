@@ -1,37 +1,41 @@
 #### Activating the Development Build Systems
 
-First, make sure **Tools → Build Systems → Run** is selected in the menu.
+Select *Build With: Run* in the command palette (<kbd>Ctrl+Shift+B</kbd>).
 
-This will activate the development build systems specified in the *Dart
-.sublime-project*. These build systems are different to the ones included in
-*Support/Dart.build-system*. The second ones are meant for end-users, that is,
-developers working on dart code.
+(Note: Build system selection
+has changed significantly
+in recent versions of Sublime Text.
+This documentation refers
+to the latest version of Sublime Text.)
+
+This will activate the build system
+specified in the *Dart .sublime-project*,
+intended for developers of the Dart plugin for Sublime Text.
+This build system is different
+to the one included in *Support/Dart.build-system*.
+The second one is meant for end-users of this plugin,
+that is,
+developers working on Dart code.
 
 
-#### A Word of Warning
+#### Building Versions from Sublime Text
 
-Do not mix *Dart.sublime-package* and manually copied versions. It will cause
-annoying subtle problems.
+Press <kbd>F7</kbd>. The current files
+will be published to *\<Data\>/Packages\Dart*.
 
 
-#### Building Versions Automatically
+### Building Versions from the Command Line
 
-Press <kbd>F7</kbd>. A new *Dart.sublime-package* will be output to *./dist*
-and copied to *\<Data\>/Installed Packages*.
+First, switch to the project's directory.
 
-**Note:** This package is distributed as a folder to users. By contrast, if
-you create an automatic build as described in this section, you will end up
-with a *Dart.sublime-package* file under *\<Data\>/Installed Packages*. Keep
-this in mind while developing this package.
+On Windows, run `.\Build.ps1`
+from a PowerShell console.
 
-In particular, some commands that access resources in the package (such as
-reading configuration files) may not work in your local setup, but still work
-fine for end users (who'd have all files in a plain folder).
-
-At the moment, this option for building versions exists solely for the package
-developers' convenience.
+On Linux and OS X, run `./build.sh`
+from a terminal.
 
 
 #### Building Versions Manually
 
-Copy the content of this repo's root to your *Packages/Dart* directory.
+Copy the content of this repo's root
+to your *\<Data\>/Packages\Dart* directory.
