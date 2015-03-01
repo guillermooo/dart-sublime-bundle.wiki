@@ -6,6 +6,8 @@ https://github.com/guillermooo/dart-sublime-bundle-releases.
 
 To make a new release, run the following script from a PowerShell console:
 
+	py -3 scripts/make_release.py
+	# edit changelog and Package Control message for the new version
 	bin/Publish -Tag <tag_name>
 
 In order for a version to reach users, it must be tagged. PC is strict about
