@@ -1,8 +1,15 @@
 At the time of this writing, we're using Package Control to distribute this
-package to users. Some remarks:
+plugin to users. Some remarks:
+
+This plugin is released from a separate repository:
+https://github.com/guillermooo/dart-sublime-bundle-releases.
+
+To make a new release, run the following script from a PowerShell console:
+
+    bin/Publish -Tag <tag_name>
 
 In order for a version to reach users, it must be tagged. PC is strict about
-tagging; it uses the semantic versioning scheme.
+tagging and uses the semantic versioning scheme.
 
 Currently, we're deploying the package as a folder under Sublime Text's
 *Packages* folder.
@@ -10,12 +17,3 @@ Currently, we're deploying the package as a folder under Sublime Text's
 If needed, the PC deployment configuration for this package must be changed in
 the PC channel repository, hosted on GitHub. Instructions about all
 available options can be found in the Package Control site.
-
----
-
-**Note:** Scripts included in this package will build *.sublime-package* files
-for you and deploy them locally so it's easier to test them. Keep in mind that
-the end-user might be seeing different results because PC uses a folder instead.
-
-(The dev scripts in this package should be changed to use the same deployment
-type as our PC configuration.)
