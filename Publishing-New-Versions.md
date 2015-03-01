@@ -6,9 +6,8 @@ https://github.com/guillermooo/dart-sublime-bundle-releases.
 
 To make a new release, run the following script from a PowerShell console:
 
-```powershell
-bin/Publish -Tag <tag_name>
-```
+	bin/Publish -Tag <tag_name>
+
 In order for a version to reach users, it must be tagged. PC is strict about
 tagging and uses the semantic versioning scheme.
 
