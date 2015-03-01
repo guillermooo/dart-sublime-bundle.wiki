@@ -41,7 +41,7 @@ Clone the source repository from:
 
     https://github.com/guillermooo/dart-sublime-bundle-releases
 
-Copy its content to a new directory named `Dart`
+Copy its content to a new directory named *Dart*
 inside *\<Data\>/Packages/Dart*.
 
 You can access the *Packages* folder
