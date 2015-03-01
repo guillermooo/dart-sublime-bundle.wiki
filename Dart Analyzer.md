@@ -1,5 +1,9 @@
 ### Getting Started
 
+///
+This feature is deprecated and will be removed from Dart in a future version.
+///
+
 The Dart Analyzer is deactivated by default.
 To activate this feature
 you must set the `dart_linter_active` setting to `true`.
