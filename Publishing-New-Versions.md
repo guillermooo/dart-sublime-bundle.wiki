@@ -16,6 +16,10 @@ from a PowerShell console:
 	# edit changelog and Package Control message for the new version
 	bin/Publish -Tag <tag_name>
 
+All build scripts are being rewritten in Dart.
+At the moment, though,
+both Python and Dart scripts are used.
+
 In order for a version to reach users,
 it must be tagged.
 PC is strict about tagging
