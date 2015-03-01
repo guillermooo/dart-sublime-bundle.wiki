@@ -6,11 +6,24 @@ This repository is connected to CI servers. Every pull request and commit trigge
 
 While working on this package locally, you should run the tests periodically. To do so, follow these steps:
 
-#### Activating the Build Systems for Developers
+### Activating the Development Build System
 
-First, make sure **Tools → Build Systems → Run** is selected in the main menu.
+Select *Build With: Run* in the command palette (<kbd>Ctrl+Shift+B</kbd>).
 
-This will activate the development build systems specified in the *Dart.sublime-project*. These build systems are different to the ones included in *Support/Dart.build-system*. The second ones are meant for end-users, that is, developers working on Dart code.
+(Note: Build system selection
+has changed significantly
+in recent versions of Sublime Text.
+This documentation refers
+to the latest version of Sublime Text.)
+
+This will activate the build system
+specified in the *Dart .sublime-project*,
+intended for developers of the Dart plugin for Sublime Text.
+This build system is different
+to the one included in *Support/Dart.build-system*.
+The second one is meant for end-users of this plugin,
+that is,
+developers working on Dart code.
 
 #### Running All Tests
 
