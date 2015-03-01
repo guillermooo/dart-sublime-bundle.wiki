@@ -1,4 +1,4 @@
-### Activating the Development Build Systems
+### Activating the Development Build System
 
 Select *Build With: Run* in the command palette (<kbd>Ctrl+Shift+B</kbd>).
 
