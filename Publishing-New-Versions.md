@@ -11,7 +11,7 @@ To make a new release, run the following script from a PowerShell console:
 	bin/Publish -Tag <tag_name>
 
 In order for a version to reach users, it must be tagged. PC is strict about
-tagging and uses the semantic versioning scheme.
+tagging and uses the [semantic versioning][semver] scheme.
 
 Currently, we're deploying the package as a folder under Sublime Text's
 *Packages* folder.
@@ -19,3 +19,5 @@ Currently, we're deploying the package as a folder under Sublime Text's
 If needed, the PC deployment configuration for this package must be changed in
 the PC channel repository, hosted on GitHub. Instructions about all
 available options can be found in the Package Control site.
+
+[semver]: http://semver.org/
