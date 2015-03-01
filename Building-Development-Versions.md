@@ -1,4 +1,4 @@
-#### Activating the Development Build Systems
+### Activating the Development Build Systems
 
 Select *Build With: Run* in the command palette (<kbd>Ctrl+Shift+B</kbd>).
 
@@ -24,7 +24,7 @@ Press <kbd>F7</kbd>. The current files
 will be published to *\<Data\>/Packages\Dart*.
 
 
-### Building Versions from the Command Line
+#### Building Versions from the Command Line
 
 First, switch to the project's directory.
 
@@ -38,4 +38,4 @@ from a terminal.
 #### Building Versions Manually
 
 Copy the content of this repo's root
-to your *\<Data\>/Packages\Dart* directory.
+to your *\<Data\>/Packages/Dart* directory.
