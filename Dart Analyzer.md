@@ -1,8 +1,10 @@
 ### Getting Started
 
-~~~
+///
+
 This feature is deprecated and will be removed from Dart in a future version.
-~~~
+
+///
 
 The Dart Analyzer is deactivated by default.
 To activate this feature
