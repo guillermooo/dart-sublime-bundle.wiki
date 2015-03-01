@@ -4,9 +4,11 @@ The Dart plugin for Sublime requires a local install
 of the Dart SDK. To get the Dart SDK,
 follow the [Dart SDK installation instructions][sdk].
 
+
 ## Installing
 
-You can install this package in two ways.
+You can install this plugin in two ways.
+
 
 #### Package Control (recommended)
 
@@ -32,12 +34,15 @@ You may need to restart Sublime Text
 before you can start using all the features
 in the Dart plugin.
 
+
 #### Manually
 
-- Clone the source repository from
-  https://github.com/guillermooo/dart-sublime-bundle
-- Copy its content to a new directory named `Dart`
-  inside Sublime Text's `Packages` folder.
+Clone the source repository from:
+
+  https://github.com/guillermooo/dart-sublime-bundle-releases
+
+Copy its content to a new directory named `Dart`
+inside *\<Data\>/Packages/Dart*.
 
 You can access the *Packages* folder
 from the Sublime Text main menu:
@@ -45,6 +50,7 @@ from the Sublime Text main menu:
 Alternatively, you can open the command palette
 (see table above)
 and select the **Browse Packages** item.
+
 
 ## Configuring
 
@@ -57,10 +63,10 @@ In Sublime Text, open your _Dart settings file_
 
 There are two ways to open this file.
 
-We recommend using the system menu.
+We recommend using the main menu.
 Go to **Preferences → Package Settings → Dart → Settings – User**.
 
-Alternatively, you can use a keyboard shortcut.
+Alternatively, you can use the command palette.
 
 Operating System   | Action | Keyboard Shortcut
 ------------------ | ------------- | ------
@@ -71,16 +77,14 @@ Windows | Open Command Palette | <kbd>Ctrl</kbd>+<kbd>⇧</kbd>+<kbd>P</kbd>
 Open the command palette,
 then select **Preferences: Dart Settings - User**.
 
-#### Set dart_sdk_path
+#### Set `dart_sdk_path`
 
 Set `dart_sdk_path` to the path
 where the Dart SDK is located on your system
 
 ```json
 {
-  ...
   "dart_sdk_path": "/path/to/dart-sdk"
-  ...
 }
 ```
 
@@ -93,3 +97,4 @@ but the SDK's top-level directory.
 [3]: http://news.dartlang.org/2012/08/dart-plugin-for-eclipse-is-ready-for.html
 [4]: http://plugins.intellij.net/plugin/?id=6351
 [sdk]: http://www.dartlang.org/tools/sdk/
+[releases]: https://github.com/guillermooo/dart-sublime-bundle-releases
