@@ -33,7 +33,7 @@ Sublime Text.
 ##### [Using `dartfmt`](Using dartfmt)
 
 
-#### Polymer Tools
+#### Polymer
 
 Optional features that will only be available if your project declares a
 dependency on the polymer package.
@@ -43,7 +43,7 @@ dependency on the polymer package.
 
 #### Other Tools
 
-##### [Stagehand](Stagehand)
+##### [Creating new apps and projects with Stagehand](Stagehand)
 
 
 #### Configuration
