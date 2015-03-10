@@ -18,7 +18,7 @@ you.
 
 #### General
 
-##### [Enabling Error Checking](Dart Analyzer)
+##### [Turning on live analysis, errors, and warnings](Dart Analyzer)
 ##### [Useful Keyboard Shortcuts](Shortcuts)
 
 
