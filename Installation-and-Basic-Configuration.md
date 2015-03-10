@@ -79,6 +79,9 @@ then select **Preferences: Dart Settings - User**.
 
 #### Set `dart_sdk_path`
 
+This plugin works best with Dart SDK 1.9 or greater. It will work with Dart SDK 1.8,
+but the live analysis features will not work. We recommend Dart SDK 1.9 or greater.
+
 Set `dart_sdk_path` to the path
 where the Dart SDK is located on your system
 
