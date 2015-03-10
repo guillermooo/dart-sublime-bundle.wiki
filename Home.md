@@ -5,12 +5,6 @@ want to opt out, please see the [settings topic](Settings).**
 
 ---
 
-## Manual – Users
-
-If you simply want to use this package to code in Dart, this section is for
-you.
-
-
 #### Getting Started
 
 ##### [Installation and Basic Configuration](Installation and Basic Configuration)
@@ -52,22 +46,3 @@ dependency on the polymer package.
 ##### [Main Settings](Settings)
 ##### [Miscelaneous](Miscelaneous)
 
-
----
-
-
-## Manual – Developers
-
-If you want to help develop this package, read on. Contributions welcome!
-
-
-#### General
-
-##### [Building Development Versions](Building Development Versions)
-##### [Running the Test Suite](Running the Test Suite)
-##### [Publishing New Versions](Publishing New Versions)
-
-
-#### Specific
-
-##### [Editing the Syntax Definition](Editing the Syntax Definition)
