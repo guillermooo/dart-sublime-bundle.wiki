@@ -1,5 +1,3 @@
-# Contributing to this plugin
-
 If you want to help develop this package, read on. Contributions welcome!
 
 * [Building Development Versions](Building Development Versions)
