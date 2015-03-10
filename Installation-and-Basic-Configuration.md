@@ -4,6 +4,10 @@ The Dart plugin for Sublime requires a local install
 of the Dart SDK. To get the Dart SDK,
 follow the [Dart SDK installation instructions][sdk].
 
+We highly recommend using Dart SDK 1.9 or greater. If you
+use an earlier version of this SDK, you will not
+get live analysis feedback.
+
 
 ## Installing
 
