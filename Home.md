@@ -12,7 +12,7 @@ want to opt out, please see the [settings topic](Settings).**
 
 #### General
 
-##### [Turning on live analysis, errors, and warnings](Dart Analyzer)
+##### [Turning on live analysis, errors, and warnings](Live analysis, errors, and warnings)
 ##### [Useful Keyboard Shortcuts](Shortcuts)
 
 
