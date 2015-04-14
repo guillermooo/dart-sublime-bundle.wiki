@@ -1,4 +1,4 @@
-#### Format the entire file
+#### To format the active file...
 
 Run *Dart: Format* from the command palette
 to have your file formatted according to the
