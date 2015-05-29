@@ -95,6 +95,9 @@ where the Dart SDK is located on your system
 }
 ```
 
+**Using homebrew?** The best directory to use
+is `$HOMEBREW_INSTALL_LOCATION/opt/dart/libexec/`
+
 **Note:** This is **not** the path to the *bin* directory
 within the Dart SDK,
 but the SDK's top-level directory.
