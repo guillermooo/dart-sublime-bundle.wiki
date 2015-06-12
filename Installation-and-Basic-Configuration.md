@@ -102,6 +102,21 @@ is `$HOMEBREW_INSTALL_LOCATION/opt/dart/libexec/`
 within the Dart SDK,
 but the SDK's top-level directory.
 
+## Troubleshooting
+
+To see live errors and warnings, your project must
+include a `pubspec.yaml` file (even if you
+do not require any packages). This plugin uses
+that file to learn where the project root is.
+
+The most minimal `pubspec.yaml` file can be:
+
+```
+name: my_project
+version: 0.0.1
+description: My project.
+```
+
 [1]: http://wbond.net/sublime_packages/package_control
 [2]: http://www.dartlang.org/editor
 [3]: http://news.dartlang.org/2012/08/dart-plugin-for-eclipse-is-ready-for.html
