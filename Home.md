@@ -7,12 +7,12 @@ want to opt out, please see the [settings topic](Settings).**
 
 #### Getting Started
 
-##### [Installation and Basic Configuration](Installation and Basic Configuration)
+##### [Installation and Basic Configuration](Installation-and-Basic-Configuration)
 
 
 #### General
 
-##### [Turning on live analysis, errors, and warnings](Live analysis, errors, and warnings)
+##### [Turning on live analysis, errors, and warnings](Live-analysis,-errors,-and-warnings)
 ##### [Useful Keyboard Shortcuts](Shortcuts)
 
 
@@ -21,10 +21,10 @@ want to opt out, please see the [settings topic](Settings).**
 The Dart SDK includes many tools that you can run without leaving
 Sublime Text.
 
-##### [Running Files](Running Files)
-##### [Building Files](Building Files)
-##### [Using `pub`](Using Pub)
-##### [Using `dartfmt`](Using dartfmt)
+##### [Running Files](Running-Files)
+##### [Building Files](Building-Files)
+##### [Using `pub`](Using-Pub)
+##### [Using `dartfmt`](Using-dartfmt)
 
 
 #### Polymer
@@ -32,7 +32,7 @@ Sublime Text.
 Optional features that will only be available if your project declares a
 dependency on the polymer package.
 
-##### [Using Polymer Tools](Using Polymer Tools)
+##### [Using Polymer Tools](Using-Polymer-Tools)
 
 
 #### Other Tools
@@ -42,7 +42,7 @@ dependency on the polymer package.
 
 #### Configuration
 
-##### [Understanding Sublime Text Settings](About Settings)
+##### [Understanding Sublime Text Settings](About-Settings)
 ##### [Main Settings](Settings)
 ##### [Miscellaneous](Miscellaneous)
 
